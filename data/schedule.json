@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T04:09:31.662Z",
-  "updatedAtLocal": "30 nov. 2026, 06:09",
+  "updatedAt": "2026-11-30T16:07:57.969Z",
+  "updatedAtLocal": "30 nov. 2026, 18:07",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -51,6 +51,576 @@
           "start": "05:15",
           "end": "05:58",
           "title": "Mesager. Program informativ+știri sportive",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "05:58",
+          "end": "06:00",
+          "title": "Deschiderea staţiei",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "06:00",
+          "end": "06:20",
+          "title": "Arta și mitopoetica orașului Chișinău. \"Școala de tapiserie din Chișinău\". Documentar",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "06:20",
+          "end": "06:50",
+          "title": "С другой стороны",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "06:50",
+          "end": "06:55",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "06:55",
+          "end": "07:00",
+          "title": "Bună Dimineața!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:00",
+          "end": "07:10",
+          "title": "Știri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:10",
+          "end": "07:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:15",
+          "end": "08:00",
+          "title": "Bună Dimineața!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:00",
+          "end": "08:10",
+          "title": "Știri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:10",
+          "end": "08:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:15",
+          "end": "08:30",
+          "title": "Bună Dimineața!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:30",
+          "end": "08:35",
+          "title": "Știri sportive",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:35",
+          "end": "08:55",
+          "title": "Bună Dimineața!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:55",
+          "end": "09:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:00",
+          "end": "09:10",
+          "title": "Știri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:10",
+          "end": "09:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:15",
+          "end": "10:00",
+          "title": "Zi de bine - magazin utilitar",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:00",
+          "end": "10:25",
+          "title": "Dimensiunea diplomatică",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:25",
+          "end": "10:35",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:35",
+          "end": "11:30",
+          "title": "Prin muzică în Europa",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "11:30",
+          "end": "11:35",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "11:35",
+          "end": "11:55",
+          "title": "Reporter pentru sănătate",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "11:55",
+          "end": "12:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "12:00",
+          "end": "12:50",
+          "title": "Frumoasă și sălbatică. Documentar. Germania, 2022",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "12:50",
+          "end": "12:55",
+          "title": "Filler. DW. Germania",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "12:55",
+          "end": "13:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "13:00",
+          "end": "13:30",
+          "title": "Știri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "13:30",
+          "end": "13:45",
+          "title": "Știri sportive",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "13:45",
+          "end": "14:10",
+          "title": "Casa comună",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "14:10",
+          "end": "14:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "14:15",
+          "end": "15:00",
+          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 274",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:00",
+          "end": "15:10",
+          "title": "Știri pe scurt",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:10",
+          "end": "15:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:15",
+          "end": "16:00",
+          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 275",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:00",
+          "end": "16:51",
+          "title": "Lumi în derivă: Australia. Documentar. Germania, 2021",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:51",
+          "end": "16:55",
+          "title": "Filler. DW. Germania",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:55",
+          "end": "17:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "17:00",
+          "end": "17:25",
+          "title": "Știri (ru)",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "17:25",
+          "end": "17:30",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "17:30",
+          "end": "18:00",
+          "title": "Live studio. Program de divertisment",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "18:00",
+          "end": "18:05",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "18:05",
+          "end": "18:55",
+          "title": "Live studio. Program de divertisment",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "18:55",
+          "end": "19:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "19:00",
+          "end": "19:10",
+          "title": "Știri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "19:10",
+          "end": "19:15",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "19:15",
+          "end": "19:55",
+          "title": "În context",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "19:55",
+          "end": "20:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "20:00",
+          "end": "20:55",
+          "title": "Arena sportivă",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "20:55",
+          "end": "21:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:00",
+          "end": "21:30",
+          "title": "Mesager. Program informativ",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:30",
+          "end": "21:45",
+          "title": "Știri sportive",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:45",
+          "end": "21:50",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:50",
+          "end": "22:34",
+          "title": "Cuba Libre. Dramă. Portugalia, 2022. Ep. 5",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "22:34",
+          "end": "22:35",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "22:35",
+          "end": "23:05",
+          "title": "Știri externe (Glavnoe) (ru)",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "23:05",
+          "end": "23:40",
+          "title": "Scaner (ru)",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "23:40",
+          "end": "00:41",
+          "title": "Pagini din cadrul Festivalului Crescendo. W.A. Mozart : Requiem",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-11-30"
@@ -125,6 +695,396 @@
           "start": "04:40",
           "end": "06:00",
           "title": "F.A. Lupii și Zeii",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "05:58",
+          "end": "06:00",
+          "title": "Deschiderea Statiei",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "06:00",
+          "end": "07:05",
+          "title": "Hai la Hora Mare P.2",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:05",
+          "end": "07:20",
+          "title": "Tezaur. Natalia Cangea",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:20",
+          "end": "07:50",
+          "title": "Moldova de patrimoniu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "07:50",
+          "end": "08:20",
+          "title": "Artelier. Iurie Platon",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:20",
+          "end": "08:50",
+          "title": "Dor. Simion Duja",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "08:50",
+          "end": "09:00",
+          "title": "Chișinăul de ieri și de azi",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:00",
+          "end": "09:40",
+          "title": "People to people Ep.7",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:40",
+          "end": "09:55",
+          "title": "Cinemateca universală. Sandra Bullock",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "09:55",
+          "end": "10:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:00",
+          "end": "10:30",
+          "title": "Portrete în timp. Aurelian Dănilă",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:30",
+          "end": "10:35",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:35",
+          "end": "10:55",
+          "title": "Nova Ars",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "10:55",
+          "end": "11:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "11:00",
+          "end": "13:15",
+          "title": "Spectacol \"Mincinosul\"",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "13:15",
+          "end": "13:20",
+          "title": "Filler. Despre teatru. Petru Hadârcă",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "13:20",
+          "end": "14:25",
+          "title": "Ethno Jazz Festival. Roksana Smirnova și Misha Kalinin. Laura Marti Pub 1 ( + 5min )",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "14:25",
+          "end": "14:30",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "14:30",
+          "end": "14:55",
+          "title": "Orologiu sentimental. Ana Lupan",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "14:55",
+          "end": "15:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:00",
+          "end": "15:26",
+          "title": "DW Arts",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:26",
+          "end": "15:30",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:30",
+          "end": "15:56",
+          "title": "DW Euromaxx",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "15:56",
+          "end": "16:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:00",
+          "end": "16:35",
+          "title": "People to people Ep.8",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:35",
+          "end": "16:50",
+          "title": "Pur și simplu. Mii de ani la kilogram",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:50",
+          "end": "16:55",
+          "title": "Această clipă. Tăcerea peștilor",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "17:00",
+          "end": "17:50",
+          "title": "Cântec din Folclor",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "17:50",
+          "end": "18:20",
+          "title": "Tezaur. Drumul lânii la Ciobalaccia",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "18:20",
+          "end": "18:50",
+          "title": "Moldova de patrimoniu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "18:50",
+          "end": "19:00",
+          "title": "Proiect. D.Căldare",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "19:00",
+          "end": "20:00",
+          "title": "FILIT. Festivalul Internațional de Literatură și Traducere . P.1",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "20:00",
+          "end": "20:30",
+          "title": "Artelier. Tabăra de sculptură de la Ungheni",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "20:30",
+          "end": "21:00",
+          "title": "Dor. S.Crețu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:00",
+          "end": "21:54",
+          "title": "F.D. Van Gogh: două luni și o eternitate",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "21:54",
+          "end": "22:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "22:00",
+          "end": "23:10",
+          "title": "Film - spectacol \"Strig numele tău\"",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-11-30"
+        },
+        {
+          "day": 1,
+          "dayName": "luni",
+          "start": "23:10",
+          "end": "00:10",
+          "title": "Memory Lane: Pharell Williams",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-11-30"
@@ -1137,6 +2097,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Te întrebi de unde poți cumpăra cadouri de Crăciun create de producători locali? La Chișinău va avea loc târgul „DĂRUIALĂ”",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "„Violeta merge la Moscova”, dar trece și pe la Clubul de carte #diez și Librăriile Cartier. Când va avea loc întâlnirea din decembrie",
           "filler": false,
           "news": true
@@ -1209,7 +2178,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "(video) Tinerii și tinerele din raionul Edineț, în centrul celui de-al treilea episod „Direcția: NORD”. Cu ce se ocupă și ce visuri au",
+          "title": "Cine sunt noii deputați ai UTA Găgăuzia și pe listele căror partide au candidat. Doar două femei au ajuns în Legislativ",
           "filler": false,
           "news": true
         },
@@ -1218,7 +2187,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Ai întrebări despre compensații și angajarea tinerilor? Participă la o întâlnire cu ministra muncii, Natalia Plugaru",
+          "title": "Alexandr Stoianoglo a câștigat alegerile pentru funcția de bașcan al UTA Găgăuzia, potrivit rezultatelor preliminare",
           "filler": false,
           "news": true
         },
@@ -1227,7 +2196,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "„Am venit la București să demonstrez că știu și că pot.” Cătălin Dînga, despre studenția la Medicină, la UMF „Carol Davila”",
+          "title": "Ce vrei să faci săptămână viitoare? Șapte evenimente la care ai putea merge împreună cu cei dragi",
           "filler": false,
           "news": true
         },
@@ -1236,7 +2205,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "De ce laptopul trebuie pus într-o tavă separată la controlul de securitate? Explicațiile aeroportului din Chișinău",
+          "title": "Cum va fi vremea în prima săptămână de iarnă",
           "filler": false,
           "news": true
         },
@@ -1245,7 +2214,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Cum poți deveni expert în fonduri europene pentru sport: noul program internațional de master FUNDSPORT, prezentat studenților IEFS-USM",
+          "title": "Testarea națională din a IV-a: rezolvă alături de copilul tău testele la limba și literatura română din ultimii șase ani",
           "filler": false,
           "news": true
         },
@@ -1254,7 +2223,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Maib, inclusă în clasamentul Forbes al celor mai performante bănci din lume",
+          "title": "Lista oportunităților al căror termen-limită pentru înregistrare expiră în luna decembrie",
           "filler": false,
           "news": true
         },
@@ -1263,7 +2232,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Biletele la Grădina Zoologică se scumpesc. Ce servicii noi va oferi întreprinderea și cine va putea intra gratis",
+          "title": "Toți bașcanii UTA Găgăuzia. Cine a condus autonomia din 1995 până în prezent",
           "filler": false,
           "news": true
         },
@@ -1272,16 +2241,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Tot mai mulți tineri de etnie romă primesc burse de merit. Câți beneficiari sunt în acest an și ce sumă primesc lunar",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Rusia avertizează că în Moldova ar urma să fie organizată o provocare antirusă. Ce scop ar avea mesajul ambasadei",
+          "title": "„Nicio mamă nu ar trebui să aleagă între copil și carieră”: Moldova testează noi forme de îngrijire a copiilor mici",
           "filler": false,
           "news": true
         },
@@ -1394,7 +2354,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Concertul Filarmonicii „George Enescu” deschide seria evenimentelor dedicate Zilei Naționale a României în Republica Moldova",
+          "title": "Cultura mai aproape de oameni: ce pregătește Ministerul Culturii pentru localitățile țării",
           "filler": false,
           "news": true
         },
@@ -1403,7 +2363,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Proiectul cultural „Cartea ne unește” va susține bibliotecile raionale din Republica Moldova cu donații de carte românească",
+          "title": "Natura și tradițiile românești, surprinse în fotografii expuse la Chișinău",
           "filler": false,
           "news": true
         },
@@ -1412,7 +2372,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "„Supliciu”, sculptura lui Constantin Brâncuși, expusă în premieră în Republica Moldova",
+          "title": "GALERIE FOTO // Salonul Național de Fotografie „FOTOGEOGRAFICA -Sărbătoarea identității vizuale românești”, vernisat la Chișinău",
           "filler": false,
           "news": true
         },
@@ -1421,7 +2381,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "GALERIE FOTO // Sculptură semnată de Brâncuși, prezentată pentru prima dată în Republica Moldova",
+          "title": "Teatrul și tradițiile populare, mai aproape de copii. Ce pregătește Ministerul Culturii pentru 2027",
           "filler": false,
           "news": true
         },
@@ -1430,7 +2390,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "GALERIE FOTO // De la aurul lui Alexandru cel Mare la cardurile electronice: povestea banilor, surprinsă la Muzeul Național de Istorie",
+          "title": "INTERVIU MOLDPRES // Ministrul Culturii, Dan Suruceanu: „Un produs cultural de calitate are puterea de a schimba lumea”",
           "filler": false,
           "news": true
         },
@@ -1493,7 +2453,88 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Cronica ARHIVELOR // Gheorghe Neaga, un nume de referință al muzicii academice din Republica Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "O carte dedicată monumentului Reginei Maria din Chișinău va fi lansată la Târgul Gaudeamus din București",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Orchestra Filarmonicii „George Enescu” din București a susținut un concert la Chișinău, dedicat Zilei Naționale a României",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Concertul Filarmonicii „George Enescu” deschide seria evenimentelor dedicate Zilei Naționale a României în Republica Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Proiectul cultural „Cartea ne unește” va susține bibliotecile raionale din Republica Moldova cu donații de carte românească",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "„Supliciu”, sculptura lui Constantin Brâncuși, expusă în premieră în Republica Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "GALERIE FOTO // Sculptură semnată de Brâncuși, prezentată pentru prima dată în Republica Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "GALERIE FOTO // De la aurul lui Alexandru cel Mare la cardurile electronice: povestea banilor, surprinsă la Muzeul Național de Istorie",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Peste 300 de monede, expuse la Muzeul Național de Istorie a Moldovei. Două tezaure antice, prezentate în premieră",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -1566,15 +2607,6 @@
           "start": null,
           "end": null,
           "title": "„Mașinăria Cehov”, spectacol cu intrare liberă pentru studenți, elevi și persoane cu dizabilități",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -1683,78 +2715,6 @@
           "start": null,
           "end": null,
           "title": "Ministerul Culturii lansează concursul pentru Premiile anuale în domeniul culturii. Dosarele pot fi depuse până pe 15 decembrie",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Astra Film Chișinău s-a deschis cu documentarul „Elon Musk dezvăluit”, despre culisele companiei Tesla",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "MOLDOX 2026: 40 de filme documentare și cinci zile de dezbateri",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // LitFilm și-a încheiat cea de-a III-a ediție. Opt scenarii, prezentate producătorilor și regizorilor",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Festivalul Internațional de Muzică „J.S. Bach” începe astăzi la Chișinău. Programul evenimentelor",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Scriitorul austriac Thomas Glavinic, la Chișinău: O întâlnire despre puterea literaturii de a explora realitatea",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Premieră la Teatrul „Satiricus”: „Îmblânzirea scorpiei”, o montare modernă după Shakespeare",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "GALERIE FOTO // Shakespeare, într-o nouă montare la Teatrul „Satiricus”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Parcursul european al Republicii Moldova și restaurarea patrimoniului, discutate de Marta Kos și Mitropolitul Vladimir",
           "filler": false,
           "news": true
         },
