@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T05:52:13.860Z",
-  "updatedAtLocal": "4 dec. 2026, 07:51",
+  "updatedAt": "2026-12-04T14:41:50.658Z",
+  "updatedAtLocal": "4 dec. 2026, 16:41",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -1969,237 +1969,11 @@
       "schedule": "https://diez.md/category/cultura/",
       "newsOnly": true,
       "tier": "announcements",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Failed to fetch https://diez.md/category/cultura/: HTTP 403 Forbidden",
       "warning": null,
       "stale": false,
-      "slots": [
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Tot ce trebuie să știi despre BAC",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Tot ce trebuie să știi despre admiterea 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Vasile Rață deschide expoziția „Oglinda oarbă” la Galeria Plai",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Lista câștigătorilor Festivalului Internațional de Film Documentar MOLDOX 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Un film realizat de o moldoveancă a fost prezentat la două festivaluri din Franța. Despre ce este producția",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Te întrebi de unde poți cumpăra cadouri de Crăciun create de producători locali? La Chișinău va avea loc târgul „DĂRUIALĂ”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "„Violeta merge la Moscova”, dar trece și pe la Clubul de carte #diez și Librăriile Cartier. Când va avea loc întâlnirea din decembrie",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Îți place să citești romane polițiste, thrillere și mistere? La Chișinău a fost lansat un club de carte dedicat acestora",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Din Cecenia până în Palestina, Siria și Ucraina. Cinci filme despre războaiele lumii fac parte din programul MOLDOX 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Urmărește două documentare despre inteligența artificială, tehnologie și adevăr la MOLDOX 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "La Chișinău va avea loc unica licitație de artă din Moldova. Vei descoperi peste 40 de artiști vizuali emergenți",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Oameni să fim, că tehnologie avem! Descoperă ofertele de sărbători la Moldcell",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Termoelectrica revine la păcură? Cum explică autoritățile decizia de a transfera 21.780 de tone din rezervele de stat",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Elevii Școlii Internaționale Heritage au contribuit la un nou record Guinness World Records™ participând la 10 minute de lectură globală",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cooperare academică și sprijin european: delegația Parlamentului României, în vizită la USMF „Nicolae Testemițanu”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "A fost anunțată culoarea anului 2027. „O nuanță acvatică de albastru-verzui care revigorează și reîmprospătează”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Vrei să înveți cum poți utiliza inteligența artificială la muncă? Participă la un workshop practic organizat în capitală",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cum poți afla gratuit dacă ai putea să ai ori chiar ai HIV? Opțiuni de testare în Republica Moldova",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "SumoBot Challenge Moldova 2026: 218 echipe, patru competiții regionale și roboți în ring",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "#diez &copy; 2026 - Toate drepturile rezervate",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Gestionează consimțământul",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "The technical storage or access that is used exclusively for statistical purposes.",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Administrează vânzătorii {vendor_count}",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Citește mai multe despre aceste scopuri",
-          "filler": false,
-          "news": true
-        }
-      ]
+      "slots": []
     },
     {
       "id": "moldpres-cultura",
@@ -2254,7 +2028,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Ministrul Culturii cere un moment de reculegere în memoria victimelor atacului asupra Operei Naționale din Kiev",
+          "title": "Teatrul Național „Satiricus” prezintă spectacolul „Macbeth” în Japonia",
           "filler": false,
           "news": true
         },
@@ -2263,7 +2037,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Evenimentele culturale și gastronomice din țară, promovate în 2027 prin Agenda „Pomul Vieții”",
+          "title": "Filmul „2438 KM sau Toate drumurile duc la Roma”, lansat la Chișinău. De astăzi, povestea celor trei femei va fi văzută în toată țara",
           "filler": false,
           "news": true
         },
@@ -2272,7 +2046,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Poveștile familiilor care cresc copii cu dizabilități, aduse pe scena Teatrului Cehov",
+          "title": "GALERIE FOTO // Premiera filmului „2438 KM sau Toate drumurile duc la Roma”",
           "filler": false,
           "news": true
         },
@@ -2281,7 +2055,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "FOTO // „Pâinea care ne adună”, expoziție despre istoria și tradițiile comunităților din Moldova, inaugurată la Cahul",
+          "title": "GALERIE FOTO // Câștigătorii a două concursuri dedicate Independenței au fost premiați la Chișinău",
           "filler": false,
           "news": true
         },
@@ -2290,7 +2064,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Trei seri de film documentar, la Turnul de Apă din Chișinău: povești despre Iurie Sadovnic, demnitate și libertatea presei",
+          "title": "Cronica ARHIVELOR // Profesorul Ion Osadcenco – o viață dedicată literaturii române și formării noilor generații. 100 de ani de la naștere",
           "filler": false,
           "news": true
         },
@@ -2353,6 +2127,51 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Ministrul Culturii cere un moment de reculegere în memoria victimelor atacului asupra Operei Naționale din Kiev",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Evenimentele culturale și gastronomice din țară, promovate în 2027 prin Agenda „Pomul Vieții”",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Poveștile familiilor care cresc copii cu dizabilități, aduse pe scena Teatrului Cehov",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // „Pâinea care ne adună”, expoziție despre istoria și tradițiile comunităților din Moldova, inaugurată la Cahul",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Trei seri de film documentar, la Turnul de Apă din Chișinău: povești despre Iurie Sadovnic, demnitate și libertatea presei",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cronica ARHIVELOR // Zinaida Julea, vocea cântecului popular, într-o secvență cinematografică de acum patru decenii",
           "filler": false,
           "news": true
@@ -2381,6 +2200,15 @@
           "start": null,
           "end": null,
           "title": "FOTO // Proiectul „Cartea ne unește”, lansat în Republica Moldova: 5.000 de cărți au fost donate bibliotecilor publice din țară",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2426,15 +2254,6 @@
           "start": null,
           "end": null,
           "title": "Natura și tradițiile românești, surprinse în fotografii expuse la Chișinău",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2570,51 +2389,6 @@
           "start": null,
           "end": null,
           "title": "Expoziție dedicată caligrafiei și mecanicii scrisului, inaugurată la Rezidența „Mateevici 79”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Filmul „2438 KM sau Toate drumurile duc la Roma”, prezentat în avanpremieră publicului",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Pavilionul Republicii Moldova de la Bienala de la Veneția a atras aproximativ 50.000 de vizitatori",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "SUB SEMNUL ARTEI // Iurie Negoită: O viață dedicată teatrului și un rol în care și-a regăsit propriul destin",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "„Comunitatea mea #FărăDiscriminare”: Elevi din 24 de localități au participat la concursul național de povești inspiraționale",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "„Mașinăria Cehov”, spectacol cu intrare liberă pentru studenți, elevi și persoane cu dizabilități",
           "filler": false,
           "news": true
         },
