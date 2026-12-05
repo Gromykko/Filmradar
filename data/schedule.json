@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T03:48:30.940Z",
-  "updatedAtLocal": "5 dec. 2026, 05:48",
+  "updatedAt": "2026-12-05T13:14:31.713Z",
+  "updatedAtLocal": "5 dec. 2026, 15:14",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -1859,11 +1859,228 @@
       "schedule": "https://diez.md/category/cultura/",
       "newsOnly": true,
       "tier": "announcements",
-      "ok": false,
-      "error": "Failed to fetch https://diez.md/category/cultura/: HTTP 403 Forbidden",
+      "ok": true,
+      "error": null,
       "warning": null,
       "stale": false,
-      "slots": []
+      "slots": [
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Tot ce trebuie să știi despre BAC",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Tot ce trebuie să știi despre admiterea 2026",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Două filme premiate și un nou scurtmetraj. Evenimentul „2+1” va avea loc la Chișinău",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Imaginarium – universul ilustrațiilor de carte ale Ivankăi Costru își deschide porțile la Apartamentul 12",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Vasile Rață deschide expoziția „Oglinda oarbă” la Galeria Plai",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Lista câștigătorilor Festivalului Internațional de Film Documentar MOLDOX 2026",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Un film realizat de o moldoveancă a fost prezentat la două festivaluri din Franța. Despre ce este producția",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Te întrebi de unde poți cumpăra cadouri de Crăciun create de producători locali? La Chișinău va avea loc târgul „DĂRUIALĂ”",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "„Violeta merge la Moscova”, dar trece și pe la Clubul de carte #diez și Librăriile Cartier. Când va avea loc întâlnirea din decembrie",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Îți place să citești romane polițiste, thrillere și mistere? La Chișinău a fost lansat un club de carte dedicat acestora",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Din Cecenia până în Palestina, Siria și Ucraina. Cinci filme despre războaiele lumii fac parte din programul MOLDOX 2026",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Toți copiii din grădinițele municipiului Chișinău vor primi câte un cadou gratuit de Crăciun. Părinții sunt îndemnați să nu colecteze bani",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Ce probleme întâlnesc persoanele cu dizabilități la angajare și cu ce forme de violență se confruntă cel mai des",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Sub masca eleganței, vinul devine artă: Vernisajul Vinului de Iarnă revine pe 11 decembrie",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Ce universitate a câștigat concursul „Balul Bobocilor” din acest an",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Rezultate remarcabile pentru cercetătorii USMF „Nicolae Testemițanu” la „EURO POLITEHNICUS” 2026",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Cine sunt elevii și echipele care au fost premiate la concursurile republicane „Independența trăită, Independența povestită” și „Odă Independenței”",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Juriu internațional pentru Vinul Moldovei: 32 de experți din opt țări vor degusta în orb probele înscrise la concurs",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "#diez &copy; 2026 - Toate drepturile rezervate",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Gestionează consimțământul",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "The technical storage or access that is used exclusively for statistical purposes.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Administrează vânzătorii {vendor_count}",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Citește mai multe despre aceste scopuri",
+          "filler": false,
+          "news": true
+        }
+      ]
     },
     {
       "id": "moldpres-cultura",
