@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T22:27:31.254Z",
-  "updatedAtLocal": "5 dec. 2026, 00:27",
+  "updatedAt": "2026-12-05T03:48:30.940Z",
+  "updatedAtLocal": "5 dec. 2026, 05:48",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -18,9 +18,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "00:21",
-          "end": "01:51",
-          "title": "Crizantema de Aur 2026",
+          "start": "00:10",
+          "end": "01:11",
+          "title": "Pagini din cadrul Festivalului Crescendo. W.A. Mozart : Requiem",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -28,9 +28,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "01:51",
-          "end": "03:50",
-          "title": "Bună dimineața!",
+          "start": "01:11",
+          "end": "01:50",
+          "title": "Busola memoriei",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -38,9 +38,19 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "03:50",
+          "start": "01:50",
+          "end": "03:45",
+          "title": "Bună Dimineața!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-05"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "03:45",
           "end": "05:15",
-          "title": "Live studio. Program de divertisment",
+          "title": "Tribute. Aplauze la scena deschisă. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -69,19 +79,9 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "06:00",
-          "end": "06:50",
-          "title": "În context",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "06:50",
           "end": "06:55",
-          "title": "PUBLICITATE",
-          "filler": true,
+          "title": "Live studio. Program de divertisment",
+          "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
         },
@@ -90,8 +90,8 @@
           "dayName": "sâmbătă",
           "start": "06:55",
           "end": "07:00",
-          "title": "Bună Dimineața!",
-          "filler": false,
+          "title": "PUBLICITATE",
+          "filler": true,
           "dayAssumed": true,
           "date": "2026-12-05"
         },
@@ -99,8 +99,8 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "07:00",
-          "end": "07:10",
-          "title": "Știri",
+          "end": "07:30",
+          "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -108,19 +108,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "07:10",
-          "end": "07:15",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "07:15",
-          "end": "08:00",
-          "title": "Bună Dimineața!",
+          "start": "07:30",
+          "end": "07:40",
+          "title": "Să luăm aminte",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -128,9 +118,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "08:00",
-          "end": "08:10",
-          "title": "Știri",
+          "start": "07:40",
+          "end": "08:25",
+          "title": "Cuvintele credinței",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -138,20 +128,10 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "08:10",
-          "end": "08:15",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "08:15",
+          "start": "08:25",
           "end": "08:30",
-          "title": "Bună Dimineața!",
-          "filler": false,
+          "title": "PUBLICITATE",
+          "filler": true,
           "dayAssumed": true,
           "date": "2026-12-05"
         },
@@ -159,18 +139,8 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "08:30",
-          "end": "08:35",
-          "title": "Știri sportive",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "08:35",
           "end": "08:55",
-          "title": "Bună Dimineața!",
+          "title": "Reporter pentru sănătate",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -189,8 +159,8 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "09:00",
-          "end": "09:10",
-          "title": "Știri",
+          "end": "09:29",
+          "title": "Magazinul copiilor",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -198,8 +168,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "09:10",
-          "end": "09:15",
+          "start": "09:29",
+          "end": "09:32",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -208,9 +178,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "09:15",
-          "end": "10:00",
-          "title": "Zi de bine - magazin utilitar",
+          "start": "09:32",
+          "end": "10:02",
+          "title": "Zuper show",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -218,18 +188,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "10:00",
-          "end": "11:30",
-          "title": "Partida Moldova Open ATP Challenger 50",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "11:30",
-          "end": "11:35",
+          "start": "10:02",
+          "end": "10:05",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -238,9 +198,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "11:35",
-          "end": "11:55",
-          "title": "Focus Europa. Coproducție TRM-DW",
+          "start": "10:05",
+          "end": "10:55",
+          "title": "Frumoasă și sălbatică. Documentar. Germania, 2022",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -248,8 +208,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "11:55",
-          "end": "12:00",
+          "start": "10:55",
+          "end": "11:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -258,9 +218,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "12:00",
-          "end": "12:52",
-          "title": "Alpii: vieți la extremă. Documentar. Germania, 2020. Ep. 2",
+          "start": "11:00",
+          "end": "12:30",
+          "title": "Semifinală Moldova Open ATP 50",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -268,8 +228,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "12:52",
-          "end": "13:00",
+          "start": "12:30",
+          "end": "12:35",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -278,9 +238,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "13:00",
-          "end": "13:30",
-          "title": "Știri",
+          "start": "12:35",
+          "end": "13:35",
+          "title": "Bună seara cu Mircea Surdu!",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -288,28 +248,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "13:30",
-          "end": "13:45",
-          "title": "Știri sportive",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "13:45",
-          "end": "14:10",
-          "title": "Global US. DW. Germania",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:10",
-          "end": "14:15",
+          "start": "13:35",
+          "end": "13:40",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -318,9 +258,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "14:15",
-          "end": "15:00",
-          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 278",
+          "start": "13:40",
+          "end": "14:00",
+          "title": "ЩоTижневик. Săptămânal (ucr.)",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -328,9 +268,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "15:00",
-          "end": "15:10",
-          "title": "Știri pe scurt",
+          "start": "14:00",
+          "end": "15:30",
+          "title": "Finala de dublu Open ATP Challenger 50",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -338,8 +278,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "15:10",
-          "end": "15:15",
+          "start": "15:30",
+          "end": "15:35",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -348,9 +288,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "15:15",
-          "end": "16:00",
-          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 279",
+          "start": "15:35",
+          "end": "16:20",
+          "title": "La noi în sat",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -358,9 +298,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "16:00",
-          "end": "16:40",
-          "title": "Pământ și oameni",
+          "start": "16:20",
+          "end": "16:30",
+          "title": "Filler",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -368,20 +308,10 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "16:40",
-          "end": "16:52",
-          "title": "Shift. DW. Germania",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "16:52",
+          "start": "16:30",
           "end": "17:00",
-          "title": "PUBLICITATE",
-          "filler": true,
+          "title": "În ritm de dans",
+          "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
         },
@@ -389,8 +319,8 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "17:00",
-          "end": "17:25",
-          "title": "Știri (ru)",
+          "end": "20:15",
+          "title": "Inaugurarea pomului și a Târgului de Crăciun",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -398,8 +328,8 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "17:25",
-          "end": "17:30",
+          "start": "20:15",
+          "end": "20:20",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
@@ -408,69 +338,9 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "17:30",
-          "end": "18:00",
-          "title": "Nova Ars",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:00",
-          "end": "18:10",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:10",
-          "end": "18:55",
-          "title": "Banii. Magazin economic",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:55",
-          "end": "19:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "19:00",
-          "end": "19:10",
-          "title": "Știri",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "19:10",
-          "end": "19:15",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-05"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "19:15",
+          "start": "20:20",
           "end": "20:55",
-          "title": "Tribute. Aplauze la scena deschisă. Program de divertisment.",
+          "title": "С другой стороны",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -500,7 +370,7 @@
           "dayName": "sâmbătă",
           "start": "21:30",
           "end": "21:45",
-          "title": "Știri",
+          "title": "Știri sportive",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -519,8 +389,8 @@
           "day": 6,
           "dayName": "sâmbătă",
           "start": "21:50",
-          "end": "23:40",
-          "title": "Șapte dorințe. Comedie. Germania, 2000",
+          "end": "23:20",
+          "title": "Cuba Libre. Dramă. Portugalia, 2022. Ep. 5, 6",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
@@ -528,9 +398,29 @@
         {
           "day": 6,
           "dayName": "sâmbătă",
-          "start": "23:40",
-          "end": "00:10",
-          "title": "Știri externe (Glavnoe) (ru)",
+          "start": "23:20",
+          "end": "23:25",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-05"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "23:25",
+          "end": "23:55",
+          "title": "Busola memoriei",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-05"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "23:55",
+          "end": "00:20",
+          "title": "Proiecte de viitor. DW. Germania",
           "filler": false,
           "dayAssumed": true,
           "date": "2026-12-05"
