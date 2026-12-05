@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T13:14:31.713Z",
-  "updatedAtLocal": "5 dec. 2026, 15:14",
+  "updatedAt": "2026-12-05T21:28:40.391Z",
+  "updatedAtLocal": "5 dec. 2026, 23:28",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -1887,6 +1887,24 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "(foto) Un tramvai pe care apar peisaje și obiective turistice din Moldova circulă prin capitala Bulgariei",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Încă șapte muzee din Moldova pot fi vizitate virtual. Unde găsești tururile virtuale 3D",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Două filme premiate și un nou scurtmetraj. Evenimentul „2+1” va avea loc la Chișinău",
           "filler": false,
           "news": true
@@ -1950,7 +1968,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Îți place să citești romane polițiste, thrillere și mistere? La Chișinău a fost lansat un club de carte dedicat acestora",
+          "title": "BAC 2027: rezolvă testele la geografie din ultimii cinci ani",
           "filler": false,
           "news": true
         },
@@ -1959,7 +1977,16 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Din Cecenia până în Palestina, Siria și Ucraina. Cinci filme despre războaiele lumii fac parte din programul MOLDOX 2026",
+          "title": "Poți intra în cămin după miezul nopții? Ce spune legea despre universități, colegii și școli profesionale",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Școlile din Moldova pot participa la un program național pentru îmbunătățirea procesului de învățare și a literației în rândul elevilor",
           "filler": false,
           "news": true
         },
@@ -1987,42 +2014,6 @@
           "start": null,
           "end": null,
           "title": "Sub masca eleganței, vinul devine artă: Vernisajul Vinului de Iarnă revine pe 11 decembrie",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Ce universitate a câștigat concursul „Balul Bobocilor” din acest an",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Rezultate remarcabile pentru cercetătorii USMF „Nicolae Testemițanu” la „EURO POLITEHNICUS” 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cine sunt elevii și echipele care au fost premiate la concursurile republicane „Independența trăită, Independența povestită” și „Odă Independenței”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Juriu internațional pentru Vinul Moldovei: 32 de experți din opt țări vor degusta în orb probele înscrise la concurs",
           "filler": false,
           "news": true
         },
