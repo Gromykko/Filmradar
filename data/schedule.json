@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T23:22:57.284Z",
-  "updatedAtLocal": "10 dec. 2026, 01:22",
+  "updatedAt": "2026-12-10T11:32:15.088Z",
+  "updatedAtLocal": "10 dec. 2026, 13:31",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2107,6 +2107,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Moș Crăciun te invită la o plimbare prin Chișinău. Care este programul troleibuzului turistic în 2026",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Concertul lui NAVAI, anulat cu o zi înainte. De ce Ministerul Culturii a dat aviz pozitiv, iar Poliția de Frontieră a refuzat intrarea în țară",
           "filler": false,
           "news": true
@@ -2179,7 +2188,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Un film realizat de o moldoveancă a fost prezentat la două festivaluri din Franța. Despre ce este producția",
+          "title": "Cât de bine „prietenesc” elevii moldoveni cu tehnologia? Au fost publicate rezultatele evaluării competențelor digitale",
           "filler": false,
           "news": true
         },
@@ -2188,7 +2197,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Ești profesor debutant? Participă la un Bootcamp de două zile, organizat la Chișinău",
+          "title": "În 2026, Gala Studenților Originari din Republica Moldova va reuni tineri moldoveni din 38 de țări. Cum să te înscrii",
           "filler": false,
           "news": true
         },
@@ -2197,7 +2206,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Instituțiile de învățământ din Chișinău pot participa la un concurs dedicat excelenței în educație. Cum se pot înscrie",
+          "title": "Elevii din Republica Moldova au obținut patru medalii la Olimpiada Internațională de Științe pentru Juniori",
           "filler": false,
           "news": true
         },
@@ -2206,7 +2215,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "De la 180 de aplicații la 29 de pitch-uri: Moldova Innovation Fund intră în etapa finală de selecție",
+          "title": "De ce olimpiadele din acest an încep cu două luni mai devreme? Explicația Ministerului Educației",
           "filler": false,
           "news": true
         },
@@ -2215,7 +2224,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Topul celor mai populare prenume de băieți și fete pe care le-au ales părinții din Moldova în 2026",
+          "title": "E plăcut să dăruiești: Orange Moldova și The Motans aduc mult așteptatele surprize de Crăciun",
           "filler": false,
           "news": true
         },
@@ -2224,7 +2233,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Cine sunt câștigătorii concursului „Limba noastră-i o comoară”. Premiul Mare a fost obținut de către un liceu din Cahul",
+          "title": "Trei evenimente cu specific georgian au loc în luna decembrie la GioGio. Cum poți rezerva locul",
           "filler": false,
           "news": true
         },
@@ -2233,16 +2242,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "(video) Muncește cu ziua și își crește singur cei doi fii. Povestea lui Alexandru, un tată din raionul Sângerei",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "(video) 13 persoane au fost reținute după perchezițiile CNA la Ministerul Apărării. Anatolie Nosatîi demisionează",
+          "title": "Din 11 decembrie, „Știu că Știi” revine la Jurnal TV cu Sezonul 3: 16 echipe, 1.200 de întrebări și un premiu de 100.000 de lei",
           "filler": false,
           "news": true
         },
@@ -2355,6 +2355,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Republica Moldova și România pregătesc noi proiecte comune pentru promovarea artiștilor și susținerea instituțiilor culturale",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Noi perspective pentru patrimoniul evreiesc: sediu permanent pentru muzeu și restaurarea cimitirului din Chișinău",
           "filler": false,
           "news": true
@@ -2383,15 +2392,6 @@
           "start": null,
           "end": null,
           "title": "GALERIE FOTO // Arta contemporană azeră, prezentată într-o expoziție la Muzeul Național de Artă al Moldovei",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Expoziția „În cea de-a mia și a doua noapte”, prezentată la Bienala de la Veneția, ajunge la Chișinău",
           "filler": false,
           "news": true
         },
@@ -2446,6 +2446,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Expoziția „În cea de-a mia și a doua noapte”, prezentată la Bienala de la Veneția, ajunge la Chișinău",
           "filler": false,
           "news": true
         },
@@ -2526,7 +2535,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Premiul Național 2026 // Șapte personalități, recompensați pentru excelență în cultură, știință și sport",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2535,7 +2544,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Premiul Național 2026 // Șapte personalități, recompensați pentru excelență în cultură, știință și sport",
           "filler": false,
           "news": true
         },
@@ -2707,15 +2716,6 @@
           "start": null,
           "end": null,
           "title": "Cultura mai aproape de oameni: ce pregătește Ministerul Culturii pentru localitățile țării",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Natura și tradițiile românești, surprinse în fotografii expuse la Chișinău",
           "filler": false,
           "news": true
         },
