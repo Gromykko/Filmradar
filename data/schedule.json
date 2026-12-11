@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:32:15.088Z",
-  "updatedAtLocal": "10 dec. 2026, 13:31",
+  "updatedAt": "2026-12-11T04:43:01.791Z",
+  "updatedAtLocal": "11 dec. 2026, 06:42",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -16,574 +16,564 @@
       "stale": false,
       "slots": [
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "00:25",
-          "end": "01:50",
-          "title": "Moldovan Național Youth Orchestra.Concert aniversar",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "01:50",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "02:06",
           "end": "03:50",
           "title": "Bună dimineața!",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "03:50",
           "end": "05:15",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "05:15",
           "end": "05:58",
           "title": "Mesager. Program informativ + știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "05:58",
           "end": "06:00",
           "title": "Deschiderea stației",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "06:00",
           "end": "06:50",
           "title": "În context",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "06:50",
           "end": "06:55",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "06:55",
           "end": "07:00",
           "title": "Bună Dimineața!",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "07:00",
           "end": "07:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "07:10",
           "end": "07:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "07:15",
           "end": "08:00",
           "title": "Bună Dimineața!",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:00",
           "end": "08:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:10",
           "end": "08:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:15",
           "end": "08:30",
           "title": "Bună Dimineața!",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:30",
           "end": "08:35",
           "title": "Știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:35",
           "end": "08:55",
           "title": "Bună Dimineața!",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "08:55",
           "end": "09:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "09:00",
           "end": "09:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "09:10",
           "end": "09:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "09:15",
           "end": "10:00",
           "title": "Zi de bine - magazin utilitar",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "10:00",
-          "end": "10:28",
-          "title": "Moldova de patrimoniu",
+          "end": "10:25",
+          "title": "Focus Europa. Coproducție TRM-DW",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "10:28",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "10:25",
           "end": "10:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "10:30",
           "end": "11:00",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "11:00",
           "end": "11:05",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "11:05",
           "end": "11:55",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "11:55",
           "end": "12:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "12:00",
-          "end": "12:55",
-          "title": "EU și UE",
+          "end": "12:50",
+          "title": "Marile lacuri sălbatice. Documentar. Germania, 2022. Ep. 3",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "12:55",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "12:50",
           "end": "13:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "13:00",
           "end": "13:30",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "13:30",
           "end": "13:45",
           "title": "Știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "13:45",
           "end": "14:10",
-          "title": "ЩоTижневик. Săptămânal (ucr.)",
+          "title": "Made in Germany. DW. Germania",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "14:10",
           "end": "14:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "14:15",
           "end": "15:00",
-          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 280",
+          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 281",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "15:00",
           "end": "15:10",
           "title": "Știri pe scurt",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "15:10",
           "end": "15:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "15:15",
-          "end": "15:59",
-          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 281",
+          "end": "16:00",
+          "title": "Spitalul Santa Rosa. Serial romance. Columbia, 2022. Ep. 282",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "15:59",
-          "end": "16:57",
-          "title": "Marile lacuri sălbatice. Documentar. Germania, 2022. Ep. 2",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "16:00",
+          "end": "16:40",
+          "title": "Pământ și oameni",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "16:57",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "16:40",
+          "end": "16:52",
+          "title": "Shift. DW. Germania",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "16:52",
           "end": "17:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "17:00",
           "end": "17:25",
           "title": "Știri (ru)",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "17:25",
           "end": "17:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "17:30",
-          "end": "18:00",
-          "title": "Live studio. Program de divertisment",
+          "end": "17:55",
+          "title": "In ritm de dans",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "18:00",
-          "end": "18:05",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "17:55",
+          "end": "18:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "18:05",
-          "end": "18:55",
-          "title": "Live studio. Program de divertisment",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "18:00",
+          "end": "18:30",
+          "title": "Всегда на высоте",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "18:30",
+          "end": "18:55",
+          "title": "Banii. Magazin economic",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
           "start": "18:55",
           "end": "19:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "19:00",
           "end": "19:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "19:10",
           "end": "19:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "19:15",
-          "end": "19:55",
-          "title": "În context",
+          "end": "20:55",
+          "title": "Tribute. Aplauze la scena deschisă. Program de divertisment.",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "19:55",
-          "end": "20:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "20:00",
-          "end": "20:52",
-          "title": "Marele smog din Londra . Documentar. Franța, 2025",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "20:52",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "20:55",
           "end": "21:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "21:00",
           "end": "21:30",
           "title": "Mesager. Program informativ",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "21:30",
           "end": "21:45",
-          "title": "Știri sportive",
+          "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "21:45",
           "end": "21:50",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "21:50",
-          "end": "23:21",
-          "title": "Șapte dorințe. Comedie. Germania, 2000",
+          "end": "22:43",
+          "title": "Istoria nespusă a tinerilor sportivi. Documentar. Franța, 2024",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "23:21",
-          "end": "23:25",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "22:43",
+          "end": "22:45",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "23:25",
-          "end": "23:55",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "22:45",
+          "end": "23:15",
           "title": "Știri externe (Glavnoe) (ru)",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "23:55",
-          "end": "02:06",
-          "title": "Spectacol. Madaae Butterfly",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "23:15",
+          "end": "01:22",
+          "title": "Gaetano Donizetti-Lucia di Lammermoor. Spectacol din cadrul festivalului de operă și balet „Maria Bieșu”",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         }
       ]
     },
@@ -600,504 +590,384 @@
       "stale": false,
       "slots": [
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "00:00",
-          "end": "00:25",
-          "title": "Singur în fața dragostei. Lidia Istrati",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "01:30",
+          "end": "02:50",
+          "title": "Moldocrescendo. Metamorfoze",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "00:25",
-          "end": "00:55",
-          "title": "Identitate Basarabia. Alexandrina Hristov",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "02:50",
+          "end": "03:20",
+          "title": "Orologiu sentimental A.Gugel",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "00:55",
-          "end": "01:00",
-          "title": "Necuvintele",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "03:20",
+          "end": "04:20",
+          "title": "Concert. Alternosfera",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "01:00",
-          "end": "03:05",
-          "title": "Festivalul-Concurs Internațional de Muzică Corală \"„A ruginit frunza din vii”",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "03:05",
-          "end": "04:00",
-          "title": "De-ale teatrului. Domnica Darienco",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "04:00",
-          "end": "05:00",
-          "title": "Telefilm prezintă: Dirijorii",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "05:00",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "04:20",
           "end": "06:00",
-          "title": "Spectacol \"Ultima bandă de magnetofon\"",
+          "title": "Spectacol \" Copiii foametei. Mărturii \"",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "05:58",
           "end": "06:00",
           "title": "Deschiderea Statiei",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "06:00",
           "end": "06:50",
-          "title": "Evantai Folclor",
+          "title": "Autograf cu orchestra \"Busuioc Moldovenesc\"",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "06:50",
-          "end": "07:05",
-          "title": "Tezaur. Timpul nostru se măsoară în altițe",
+          "end": "07:20",
+          "title": "Tezaur. Festivalul tradițiilor românești P.1",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "07:05",
-          "end": "07:35",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "07:20",
+          "end": "07:50",
           "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "07:35",
-          "end": "07:50",
-          "title": "Proiect. Pavilion RM",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "07:50",
-          "end": "07:55",
-          "title": "Necuvintele",
+          "end": "08:00",
+          "title": "Chișinăul de ieri și de azi",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "07:55",
-          "end": "08:00",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "08:00",
+          "end": "08:30",
+          "title": "Artelier. Miahi Țăruș",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Dor. Anatol Lupu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "09:00",
+          "end": "09:35",
+          "title": "People to people Ep.18",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "09:35",
+          "end": "09:50",
+          "title": "Antinostalgia. Icoanele trecutului sovietic",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "09:50",
+          "end": "09:55",
           "title": "Reflecții de iarnă",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "08:00",
-          "end": "08:30",
-          "title": "Artelier. Ștefan Coman",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "08:30",
-          "end": "09:00",
-          "title": "Dor. Filmul \"Vreau să cânt\"",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "09:00",
-          "end": "09:40",
-          "title": "People to people Ep.17",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "09:40",
-          "end": "09:50",
-          "title": "F.D. Capra",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "09:50",
-          "end": "09:55",
-          "title": "Acastă clipă. Stop cadru. Iulian Sochircă",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "09:55",
           "end": "10:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "10:00",
           "end": "10:30",
           "title": "# Cultura",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "10:30",
           "end": "10:35",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "10:35",
-          "end": "10:50",
-          "title": "Lecturi A la carte",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "10:50",
-          "end": "10:55",
-          "title": "Reflecții de iarnă",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "10:55",
-          "end": "11:00",
-          "title": "Publicitate",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "11:00",
-          "end": "12:55",
-          "title": "Spectacol \" Copiii foametei. Mărturii \"",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "12:55",
-          "end": "13:00",
-          "title": "Publicitate",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "13:00",
-          "end": "13:20",
-          "title": "Proiect. Pavilion RM",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "13:20",
-          "end": "13:25",
-          "title": "Publicitate",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "13:25",
-          "end": "14:55",
-          "title": "Moldocrescendo. Metamorfoze",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "14:55",
-          "end": "15:00",
-          "title": "Publicitate",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "15:00",
-          "end": "15:50",
-          "title": "Focul din vatră. Mihai Țăruș",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "15:50",
-          "end": "15:55",
+          "end": "10:40",
           "title": "Necuvintele",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "10:40",
+          "end": "11:15",
+          "title": "Portrete în timp. Leonida Lari",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "11:15",
+          "end": "13:40",
+          "title": "Spectacol \"Trei surori\" P.1+P.2",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "13:40",
+          "end": "15:05",
+          "title": "Moldocrescendo. Metamorfoze",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "15:05",
+          "end": "15:10",
+          "title": "5 minute la muzeu. Ester Grecu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "15:10",
+          "end": "15:40",
+          "title": "Proiect. Anna Godzina",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "15:40",
+          "end": "15:55",
+          "title": "Lecturi A la carte. Larisa Turea",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
           "start": "15:55",
           "end": "16:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "16:00",
-          "end": "16:35",
-          "title": "People to people Ep.18",
+          "end": "16:40",
+          "title": "People to people Ep.19",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "16:35",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "16:40",
           "end": "16:55",
-          "title": "Antinostalgia. Icoanele trecutului sovietic",
+          "title": "Cinemateca universală. William Clark Gable",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "16:55",
           "end": "17:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "17:00",
-          "end": "17:50",
-          "title": "Autograf cu orchestra \"Busuioc Moldovenesc\"",
+          "end": "17:40",
+          "title": "Evantai Folcloric. Surorile Osoianu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "17:50",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "17:40",
           "end": "17:55",
-          "title": "Necuvintele",
+          "title": "Respiro",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "17:55",
           "end": "18:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "18:00",
           "end": "18:30",
-          "title": "Tezaur. Festivalul tradițiilor românești P.1",
+          "title": "Tezaur. Festivalul tradițiilor românești P.2",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "18:30",
           "end": "19:00",
           "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
+          "day": 5,
+          "dayName": "vineri",
           "start": "19:00",
-          "end": "19:30",
-          "title": "Orologiu sentimental A.Gugel",
+          "end": "19:55",
+          "title": "Alb sau Negru. Leonida Lari",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "19:30",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "19:55",
           "end": "20:00",
-          "title": "Vedete în recital. Nina Crulicovschi",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "20:00",
-          "end": "20:30",
-          "title": "Artelier. Miahi Țăruș",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "20:30",
-          "end": "21:00",
-          "title": "Dor. Anatol Lupu",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "21:00",
-          "end": "21:54",
-          "title": "F.D. Boticelli",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-10"
-        },
-        {
-          "day": 4,
-          "dayName": "joi",
-          "start": "21:54",
-          "end": "22:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "22:00",
-          "end": "23:00",
-          "title": "Concert. Alternosfera",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "20:00",
+          "end": "21:00",
+          "title": "F.D. Nașterea lui Charlot",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
         },
         {
-          "day": 4,
-          "dayName": "joi",
-          "start": "23:00",
-          "end": "01:30",
-          "title": "Expresul de noapte. F.A. Anișoara",
+          "day": 5,
+          "dayName": "vineri",
+          "start": "21:00",
+          "end": "23:20",
+          "title": "Gala Excelentei muzicale 2026",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-10"
+          "date": "2026-12-11"
+        },
+        {
+          "day": 5,
+          "dayName": "vineri",
+          "start": "23:20",
+          "end": "00:25",
+          "title": "F.A. Piciul",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-11"
         }
       ]
     },
@@ -2188,6 +2058,33 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Care categorii de bugetari vor beneficia de cele mai mari creșteri salariale din 2027. Deputații au aprobat reforma salarială",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Concursul Național „VINUL MOLDOVEI”: 468 de vinuri evaluate după standarde internaționale de calitate",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "ATIC lansează ASCEND, un proiect dedicat dezvoltării antreprenoriatului tehnologic, accelerării startupurilor și atragerii investițiilor, cu sprijinul EU4Innovation East",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cât de bine „prietenesc” elevii moldoveni cu tehnologia? Au fost publicate rezultatele evaluării competențelor digitale",
           "filler": false,
           "news": true
@@ -2197,7 +2094,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "În 2026, Gala Studenților Originari din Republica Moldova va reuni tineri moldoveni din 38 de țări. Cum să te înscrii",
+          "title": "În 2026 Gala Studenților Originari din Republica Moldova va reuni tineri moldoveni din 38 de țări. Cum să te înscrii",
           "filler": false,
           "news": true
         },
@@ -2225,24 +2122,6 @@
           "start": null,
           "end": null,
           "title": "E plăcut să dăruiești: Orange Moldova și The Motans aduc mult așteptatele surprize de Crăciun",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Trei evenimente cu specific georgian au loc în luna decembrie la GioGio. Cum poți rezerva locul",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Din 11 decembrie, „Știu că Știi” revine la Jurnal TV cu Sezonul 3: 16 echipe, 1.200 de întrebări și un premiu de 100.000 de lei",
           "filler": false,
           "news": true
         },
@@ -2355,6 +2234,24 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "CRONICA ARHIVELOR // Anatol Eremia, lingvistul care a descifrat istoria ascunsă în numele localităților din Republica Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Delegația Uniunii Europene a donat cărți pentru „Biblioteca de sub brad” de la Președinție",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Republica Moldova și România pregătesc noi proiecte comune pentru promovarea artiștilor și susținerea instituțiilor culturale",
           "filler": false,
           "news": true
@@ -2374,24 +2271,6 @@
           "start": null,
           "end": null,
           "title": "Discover Călărași, un ghid digital pentru descoperirea atracțiilor și traseelor turistice din raion",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Extinderea cooperării culturale dintre Republica Moldova și România, discutată la București",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "GALERIE FOTO // Arta contemporană azeră, prezentată într-o expoziție la Muzeul Național de Artă al Moldovei",
           "filler": false,
           "news": true
         },
@@ -2446,6 +2325,24 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Extinderea cooperării culturale dintre Republica Moldova și România, discutată la București",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "GALERIE FOTO // Arta contemporană azeră, prezentată într-o expoziție la Muzeul Național de Artă al Moldovei",
           "filler": false,
           "news": true
         },
@@ -2517,6 +2414,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Banca Națională a Moldovei",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Municipiul Cahul, recomandat să reprezinte Republica Moldova în competiția pentru titlul de Capitală Europeană a Culturii 2033",
           "filler": false,
           "news": true
@@ -2527,15 +2433,6 @@
           "start": null,
           "end": null,
           "title": "FOTO // Volumul „Monumentul Reginei Maria a României – un simbol al unității naționale în inima Chișinăului”, lansat la Gaudeamus București",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2698,24 +2595,6 @@
           "start": null,
           "end": null,
           "title": "Peste 3.000 de spectatori la cea de-a XI-a ediție MOLDOX. Trei filme au fost premiate",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "VIDEO // Președinția lansează campania „Biblioteca de sub brad”. Maia Sandu: „Vom avea grijă ca aceste cărți să ajungă la copiii din toată țara”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cultura mai aproape de oameni: ce pregătește Ministerul Culturii pentru localitățile țării",
           "filler": false,
           "news": true
         },
