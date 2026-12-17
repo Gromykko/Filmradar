@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T16:29:27.589Z",
-  "updatedAtLocal": "17 dec. 2026, 18:29",
+  "updatedAt": "2026-12-17T20:45:21.346Z",
+  "updatedAtLocal": "17 dec. 2026, 22:45",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2424,6 +2424,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "FOTO „Biblioteca de sub brad” // Ambasadorul României a donat cărți pentru copiii din Republica Moldova: „Transmitem dragostea pentru limba și cultura care ne unesc”",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "FOTO // Șase poduri istorice și o clădire din Cahul vor primi statut de monumente ocrotite de stat",
           "filler": false,
           "news": true
@@ -2452,15 +2461,6 @@
           "start": null,
           "end": null,
           "title": "FOTO // Cărți în dar pentru copii: Ministerul Culturii s-a alăturat campaniei „Biblioteca de sub brad”",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Satul Vorniceni are un nou muzeu dedicat istoriei și tradițiilor locale",
           "filler": false,
           "news": true
         },
@@ -2515,6 +2515,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Satul Vorniceni are un nou muzeu dedicat istoriei și tradițiilor locale",
           "filler": false,
           "news": true
         },
@@ -2595,7 +2604,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "CRONICA ARHIVELOR // Leonida Lari, una dintre figurile marcante ale Mișcării de Renaștere Națională",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2604,7 +2613,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "CRONICA ARHIVELOR // Leonida Lari, una dintre figurile marcante ale Mișcării de Renaștere Națională",
           "filler": false,
           "news": true
         },
@@ -2776,15 +2785,6 @@
           "start": null,
           "end": null,
           "title": "GALERIE FOTO // Ceremonia de decernare a Premiului Național 2026",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Teatrul Național „Satiricus” prezintă spectacolul „Macbeth” în Japonia",
           "filler": false,
           "news": true
         },
