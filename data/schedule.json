@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T12:32:53.017Z",
-  "updatedAtLocal": "18 dec. 2026, 14:32",
+  "updatedAt": "2026-12-18T17:52:17.264Z",
+  "updatedAtLocal": "18 dec. 2026, 19:52",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -10,10 +10,10 @@
       "schedule": "https://trm.md/ro/moldova-1",
       "newsOnly": false,
       "tier": "primary",
-      "ok": false,
-      "error": "Failed to fetch https://trm.md/ro/moldova-1: HTTP 403 Forbidden",
+      "ok": true,
+      "error": null,
       "warning": null,
-      "stale": true,
+      "stale": false,
       "slots": [
         {
           "day": 5,
