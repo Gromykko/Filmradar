@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T05:52:55.834Z",
-  "updatedAtLocal": "18 dec. 2026, 07:52",
+  "updatedAt": "2026-12-18T12:32:53.017Z",
+  "updatedAtLocal": "18 dec. 2026, 14:32",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -10,10 +10,10 @@
       "schedule": "https://trm.md/ro/moldova-1",
       "newsOnly": false,
       "tier": "primary",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Failed to fetch https://trm.md/ro/moldova-1: HTTP 403 Forbidden",
       "warning": null,
-      "stale": false,
+      "stale": true,
       "slots": [
         {
           "day": 5,
@@ -2294,6 +2294,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "FOTO // Ion Casian Suruceanu, primul arheolog și muzeograf al Basarabiei, comemorat la 175 de ani de la naștere",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "FOTO „Biblioteca de sub brad” // Ambasadorul României a donat cărți pentru copiii din Republica Moldova: „Transmitem dragostea pentru limba și cultura care ne unesc”",
           "filler": false,
           "news": true
@@ -2322,15 +2331,6 @@
           "start": null,
           "end": null,
           "title": "VIDEO // „În cea de-a mia și a doua noapte”, expoziția lui Pavel Brăila, poate fi văzută la Chișinău",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Cărți în dar pentru copii: Ministerul Culturii s-a alăturat campaniei „Biblioteca de sub brad”",
           "filler": false,
           "news": true
         },
@@ -2385,6 +2385,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Cărți în dar pentru copii: Ministerul Culturii s-a alăturat campaniei „Biblioteca de sub brad”",
           "filler": false,
           "news": true
         },
@@ -2465,7 +2474,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Eurovision 2027, selecția națională: 43 de piese au fost înscrise în concurs",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2474,7 +2483,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Eurovision 2027, selecția națională: 43 de piese au fost înscrise în concurs",
           "filler": false,
           "news": true
         },
@@ -2646,15 +2655,6 @@
           "start": null,
           "end": null,
           "title": "Premiul Național 2026 // Șapte personalități, recompensați pentru excelență în cultură, știință și sport",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "GALERIE FOTO // Ceremonia de decernare a Premiului Național 2026",
           "filler": false,
           "news": true
         },
