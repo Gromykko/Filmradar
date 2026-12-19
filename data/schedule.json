@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T17:52:37.269Z",
-  "updatedAtLocal": "19 dec. 2026, 19:52",
+  "updatedAt": "2026-12-19T21:11:39.899Z",
+  "updatedAtLocal": "19 dec. 2026, 23:11",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2164,6 +2164,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "VIDEO // Douăzeci de artiști vor concura pentru a reprezenta Republica Moldova la Eurovision 2027",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "FOTO // „Covorul Dorului”, la a XIII-a ediție: un deceniu de când scoarța tradițională este recunoscută de UNESCO",
           "filler": false,
           "news": true
@@ -2192,15 +2201,6 @@
           "start": null,
           "end": null,
           "title": "FOTO // Șase poduri istorice și o clădire din Cahul vor primi statut de monumente ocrotite de stat",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cronica ARHIVELOR // Igor Zenin, fotoreporterul care a surprins în imagini istoria timpului său",
           "filler": false,
           "news": true
         },
@@ -2255,6 +2255,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Cronica ARHIVELOR // Igor Zenin, fotoreporterul care a surprins în imagini istoria timpului său",
           "filler": false,
           "news": true
         },
@@ -2335,7 +2344,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Cronica ARHIVELOR // O înregistrare rară cu Iurie Sadovnic și Anastasia Lazariuc, readusă în atenția publicului",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2344,7 +2353,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Cronica ARHIVELOR // O înregistrare rară cu Iurie Sadovnic și Anastasia Lazariuc, readusă în atenția publicului",
           "filler": false,
           "news": true
         },
@@ -2516,15 +2525,6 @@
           "start": null,
           "end": null,
           "title": "Municipiul Cahul, recomandat să reprezinte Republica Moldova în competiția pentru titlul de Capitală Europeană a Culturii 2033",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Volumul „Monumentul Reginei Maria a României – un simbol al unității naționale în inima Chișinăului”, lansat la Gaudeamus București",
           "filler": false,
           "news": true
         },
