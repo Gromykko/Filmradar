@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T06:55:49.831Z",
-  "updatedAtLocal": "19 dec. 2026, 08:55",
+  "updatedAt": "2026-12-19T13:09:23.150Z",
+  "updatedAtLocal": "19 dec. 2026, 15:09",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2164,6 +2164,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "FOTO // „Covorul Dorului”, la a XIII-a ediție: un deceniu de când scoarța tradițională este recunoscută de UNESCO",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "FOTO // Ion Casian Suruceanu, primul arheolog și muzeograf al Basarabiei, comemorat la 175 de ani de la naștere",
           "filler": false,
           "news": true
@@ -2192,15 +2201,6 @@
           "start": null,
           "end": null,
           "title": "Cronica ARHIVELOR // Igor Zenin, fotoreporterul care a surprins în imagini istoria timpului său",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "VIDEO // „În cea de-a mia și a doua noapte”, expoziția lui Pavel Brăila, poate fi văzută la Chișinău",
           "filler": false,
           "news": true
         },
@@ -2255,6 +2255,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "VIDEO // „În cea de-a mia și a doua noapte”, expoziția lui Pavel Brăila, poate fi văzută la Chișinău",
           "filler": false,
           "news": true
         },
@@ -2335,7 +2344,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Secvențe din culisele cinematografiei, într-o expoziție dedicată regizorului Ion Chistruga",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2344,7 +2353,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Secvențe din culisele cinematografiei, într-o expoziție dedicată regizorului Ion Chistruga",
           "filler": false,
           "news": true
         },
@@ -2516,15 +2525,6 @@
           "start": null,
           "end": null,
           "title": "FOTO // Volumul „Monumentul Reginei Maria a României – un simbol al unității naționale în inima Chișinăului”, lansat la Gaudeamus București",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Premiul Național 2026 // Șapte personalități, recompensați pentru excelență în cultură, știință și sport",
           "filler": false,
           "news": true
         },
