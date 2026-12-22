@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T08:47:30.599Z",
-  "updatedAtLocal": "22 dec. 2026, 10:47",
+  "updatedAt": "2026-12-22T16:40:26.196Z",
+  "updatedAtLocal": "22 dec. 2026, 18:40",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2346,6 +2346,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Măsuri sporite de siguranță la concerte și spectacole în perioada sărbătorilor de iarnă",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cronica ARHIVELOR // Valeriu Gagiu, cineastul care a adus rezistența basarabeană pe ecran, într-o secvență video din anul 1988",
           "filler": false,
           "news": true
@@ -2374,15 +2383,6 @@
           "start": null,
           "end": null,
           "title": "VIDEO // Douăzeci de artiști vor concura pentru a reprezenta Republica Moldova la Eurovision 2027",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // „Covorul Dorului”, la a XIII-a ediție: un deceniu de când scoarța tradițională este recunoscută de UNESCO",
           "filler": false,
           "news": true
         },
@@ -2437,6 +2437,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // „Covorul Dorului”, la a XIII-a ediție: un deceniu de când scoarța tradițională este recunoscută de UNESCO",
           "filler": false,
           "news": true
         },
@@ -2517,7 +2526,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "FOTO // Bustul scriitorului Ion Druță va fi instalat în parcul „Mihai Eminescu” din Soroca",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2526,7 +2535,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "FOTO // Bustul scriitorului Ion Druță va fi instalat în parcul „Mihai Eminescu” din Soroca",
           "filler": false,
           "news": true
         },
@@ -2698,15 +2707,6 @@
           "start": null,
           "end": null,
           "title": "Ministerul Culturii elaborează metodologia privind transmiterea în folosință a bisericilor-monument istoric",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cronica ARHIVELOR // Vladimir Curbet, maestrul care a dus dansul popular moldovenesc pe scenele lumii",
           "filler": false,
           "news": true
         },
