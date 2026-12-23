@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T16:32:48.032Z",
-  "updatedAtLocal": "23 dec. 2026, 18:31",
+  "updatedAt": "2026-12-23T21:32:26.715Z",
+  "updatedAtLocal": "23 dec. 2026, 23:32",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2086,8 +2086,8 @@
       "schedule": "https://voceabasarabiei.md/program-tv/?tv-channel=tv",
       "newsOnly": false,
       "tier": "secondary",
-      "ok": false,
-      "error": "Failed to fetch https://voceabasarabiei.md/program-tv/?tv-channel=tv: This operation was aborted",
+      "ok": true,
+      "error": null,
       "warning": null,
       "stale": false,
       "slots": []
