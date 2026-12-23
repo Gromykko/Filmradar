@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T09:04:14.790Z",
-  "updatedAtLocal": "23 dec. 2026, 11:03",
+  "updatedAt": "2026-12-23T16:32:48.032Z",
+  "updatedAtLocal": "23 dec. 2026, 18:31",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2086,8 +2086,8 @@
       "schedule": "https://voceabasarabiei.md/program-tv/?tv-channel=tv",
       "newsOnly": false,
       "tier": "secondary",
-      "ok": true,
-      "error": null,
+      "ok": false,
+      "error": "Failed to fetch https://voceabasarabiei.md/program-tv/?tv-channel=tv: This operation was aborted",
       "warning": null,
       "stale": false,
       "slots": []
@@ -2366,6 +2366,24 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "FOTO // Casa de Cultură din Costești, Ialoveni, renovată prin Programul „Satul European”, a fost transformată într-un Centru Multifuncțional Socio-Cultural",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Ministrul Culturii, Dan Suruceanu, anunță indemnizații de până la 120.000 de lei pentru tinerii specialiști care aleg să activeze în domeniu",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Anul 2027, dedicat lui Ion și Doinei Aldea-Teodorovici. Festivalul „Două inimi gemene” ar putea fi relansat",
           "filler": false,
           "news": true
@@ -2385,24 +2403,6 @@
           "start": null,
           "end": null,
           "title": "„Hai acasă de Crăciun”: Concerte și spectacole vor fi organizate în localitățile din țară",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Măsuri sporite de siguranță la concerte și spectacole în perioada sărbătorilor de iarnă",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cronica ARHIVELOR // Valeriu Gagiu, cineastul care a adus rezistența basarabeană pe ecran, într-o secvență video din anul 1988",
           "filler": false,
           "news": true
         },
@@ -2457,6 +2457,24 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Măsuri sporite de siguranță la concerte și spectacole în perioada sărbătorilor de iarnă",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Cronica ARHIVELOR // Valeriu Gagiu, cineastul care a adus rezistența basarabeană pe ecran, într-o secvență video din anul 1988",
           "filler": false,
           "news": true
         },
@@ -2528,6 +2546,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Banca Națională a Moldovei",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cronica ARHIVELOR // Igor Zenin, fotoreporterul care a surprins în imagini istoria timpului său",
           "filler": false,
           "news": true
@@ -2538,15 +2565,6 @@
           "start": null,
           "end": null,
           "title": "VIDEO // „În cea de-a mia și a doua noapte”, expoziția lui Pavel Brăila, poate fi văzută la Chișinău",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2709,24 +2727,6 @@
           "start": null,
           "end": null,
           "title": "FOTO // Extinderea cooperării culturale dintre Republica Moldova și România, discutată la București",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "GALERIE FOTO // Arta contemporană azeră, prezentată într-o expoziție la Muzeul Național de Artă al Moldovei",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Expoziția „În cea de-a mia și a doua noapte”, prezentată la Bienala de la Veneția, ajunge la Chișinău",
           "filler": false,
           "news": true
         },
