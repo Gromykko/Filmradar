@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T08:55:34.417Z",
-  "updatedAtLocal": "25 dec. 2026, 10:55",
+  "updatedAt": "2026-12-25T16:29:59.674Z",
+  "updatedAtLocal": "25 dec. 2026, 18:29",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2274,6 +2274,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "DOC // Registrul monumentelor ocrotite de stat va fi actualizat și completat cu șapte obiective noi. Documentul, publicat în Monitorul Oficial",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "GALERIE FOTO // Crăciunul în Republica Moldova: colinde, datini și spiritul sărbătorii",
           "filler": false,
           "news": true
@@ -2302,15 +2311,6 @@
           "start": null,
           "end": null,
           "title": "Cronica ARHIVELOR // Igor Vieru – pictorul care a dat viață satului basarabean",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "FOTO // Casa de Cultură din Costești, Ialoveni, renovată prin Programul „Satul European”, a fost transformată într-un Centru Multifuncțional Socio-Cultural",
           "filler": false,
           "news": true
         },
@@ -2365,6 +2365,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "FOTO // Casa de Cultură din Costești, Ialoveni, renovată prin Programul „Satul European”, a fost transformată într-un Centru Multifuncțional Socio-Cultural",
           "filler": false,
           "news": true
         },
@@ -2445,7 +2454,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "VIDEO // Douăzeci de artiști vor concura pentru a reprezenta Republica Moldova la Eurovision 2027",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2454,7 +2463,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "VIDEO // Douăzeci de artiști vor concura pentru a reprezenta Republica Moldova la Eurovision 2027",
           "filler": false,
           "news": true
         },
@@ -2626,15 +2635,6 @@
           "start": null,
           "end": null,
           "title": "CRONICA ARHIVELOR // Anatol Eremia, lingvistul care a descifrat istoria ascunsă în numele localităților din Republica Moldova",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Delegația Uniunii Europene a donat cărți pentru „Biblioteca de sub brad” de la Președinție",
           "filler": false,
           "news": true
         },
