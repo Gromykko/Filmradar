@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T19:40:57.791Z",
-  "updatedAtLocal": "26 dec. 2026, 21:40",
+  "updatedAt": "2026-12-26T23:37:15.991Z",
+  "updatedAtLocal": "27 dec. 2026, 01:36",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -16,544 +16,564 @@
       "stale": false,
       "slots": [
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "00:00",
-          "end": "01:55",
-          "title": "Viața lui Toby. Film biografic. SUA, 1993",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "01:55",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "01:16",
           "end": "02:21",
-          "title": "O doză de sănătate. DW. Germania",
+          "title": "Colinde corale",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "02:21",
-          "end": "03:11",
-          "title": "Crăciunul de Acasă. Orchestra „Plai Moldovenesc!”",
+          "end": "03:05",
+          "title": "La noi în sat",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "03:11",
-          "end": "16:55",
-          "title": "Codul vestimentar.DW. Germania. Ep.5,10",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "03:05",
+          "end": "03:35",
+          "title": "Всегда на высоте",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "03:15",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "03:50",
           "end": "05:15",
-          "title": "Bună Dimineața!",
+          "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "05:15",
           "end": "05:58",
-          "title": "Mesager. Program informativ+știri sportive",
+          "title": "Mesager. Program informativ + știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "05:58",
           "end": "06:00",
           "title": "Deschiderea stației",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "06:00",
-          "end": "06:53",
+          "end": "06:55",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "06:53",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "06:55",
           "end": "07:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "07:00",
           "end": "07:30",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "07:30",
           "end": "07:40",
           "title": "Să luăm aminte",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "07:40",
           "end": "08:25",
           "title": "Cuvintele credinței",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "08:25",
           "end": "08:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "08:30",
-          "end": "08:56",
-          "title": "Reporter pentru sănătate",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "08:56",
           "end": "09:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "09:00",
-          "end": "09:27",
-          "title": "Magazinul copiilor",
+          "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "09:27",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "09:00",
+          "end": "09:29",
+          "title": "Zuper show",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "09:29",
           "end": "09:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "09:30",
+          "end": "09:59",
+          "title": "Magazinul copiilor",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "09:59",
           "end": "10:00",
-          "title": "Zuper show",
-          "filler": false,
+          "title": "PUBLICITATE",
+          "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "10:00",
-          "end": "10:12",
-          "title": "Shift. DW. Germania",
+          "end": "12:52",
+          "title": "Alături de natură. Documentar Germania,2019",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "10:12",
-          "end": "11:03",
-          "title": "Ținutul lui Moș Crăciun . Documentar. Germania, 2019",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "10:52",
+          "end": "10:57",
+          "title": "Filler. Lumea sălbatică. DW. Germania. Ep.14,15",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "11:03",
-          "end": "11:10",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "10:57",
+          "end": "11:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "11:10",
-          "end": "13:10",
-          "title": "Gala de caritate „Cheia spre acasă”",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "11:00",
+          "end": "11:50",
+          "title": "O seară în familie",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "13:10",
-          "end": "13:15",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "11:50",
+          "end": "11:55",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "13:15",
-          "end": "13:20",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "11:55",
+          "end": "12:05",
+          "title": "Linu-I lin . Colinde",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "12:05",
+          "end": "13:35",
+          "title": "Zi de bine -magazin utilitar!",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "13:35",
+          "end": "13:40",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "13:40",
+          "end": "13:52",
+          "title": "Reporter. DW. Germania",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "13:52",
+          "end": "13:55",
+          "title": "Filler. Codul vestimentar„DW.Germania. Ep.7",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "13:55",
+          "end": "14:00",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "14:00",
+          "end": "14:40",
+          "title": "Pământ și oameni",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "14:40",
+          "end": "14:45",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "14:45",
+          "end": "15:12",
+          "title": "Tezaur",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "15:12",
+          "end": "15:15",
           "title": "Colind. Natalia Proca",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "13:15",
-          "end": "14:13",
-          "title": "„Plai Moldovenesc ” pe pământ strămoșesc. Spectacol muzical",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:13",
-          "end": "14:15",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:15",
-          "end": "14:31",
-          "title": "Pagini de colecție. Gh. Mustea. Concertul N2",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:31",
-          "end": "14:35",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:35",
-          "end": "15:16",
-          "title": "La noi în sat",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "15:16",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "15:15",
           "end": "15:20",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "15:20",
-          "end": "15:50",
-          "title": "ЩоTижневик. Săptămânal (ucr.)",
+          "end": "16:55",
+          "title": "Tribute. Aplauze la scena deschisă. Program de divertisment.",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "15:50",
-          "end": "16:00",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "16:55",
+          "end": "17:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "16:00",
-          "end": "16:30",
-          "title": "# Cultura",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "16:30",
-          "end": "17:00",
-          "title": "Nova Ars",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "17:00",
-          "end": "17:25",
-          "title": "Focus Europa. Coproducție TRM-DW",
+          "end": "17:28",
+          "title": "Departe / Aproape",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "17:25",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "17:28",
           "end": "17:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "17:30",
+          "end": "17:55",
+          "title": "Focus Europa. Coproducție TRM-DW",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "17:55",
           "end": "18:00",
-          "title": "Всегда на высоте",
-          "filler": false,
+          "title": "PUBLICITATE",
+          "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "18:00",
-          "end": "18:52",
-          "title": "Aripile curajului: Fata și vulturul Documentar .Germania, 2024",
+          "end": "18:30",
+          "title": "Dimensiunea diplomatică",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:52",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "18:27",
+          "end": "18:30",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "18:30",
           "end": "18:55",
-          "title": "Anotimpul colindelor….",
+          "title": "# Cultura",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:55",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "18:56",
           "end": "19:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "19:00",
           "end": "19:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "19:10",
           "end": "19:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "19:15",
-          "end": "20:13",
-          "title": "O seară în familie",
+          "end": "20:00",
+          "title": "SCANER(ru)",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "20:13",
-          "end": "20:20",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "20:20",
-          "end": "20:55",
-          "title": "С другой стороны",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "20:00",
+          "end": "20:52",
+          "title": "Romanța inimii mele. Spectacol muzical cu Orchestra Folclor",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "20:55",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "20:52",
           "end": "21:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:00",
           "end": "21:30",
           "title": "Mesager. Program informativ",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:30",
           "end": "21:45",
           "title": "Știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:45",
           "end": "21:50",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:50",
           "end": "22:00",
-          "title": "Linu-I lin . Colinde",
+          "title": "Bucuroși de oașpeți? Colinde",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "22:00",
           "end": "23:00",
-          "title": "Memory Lane. Michael Kiwanuka.Concert de muzică jazz. Australia, 2024.Sez. 5, ep. 2",
+          "title": "Sommersby, Dramă.SUA ,1998",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "23:00",
           "end": "23:05",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "23:05",
-          "end": "23:35",
-          "title": "Moldova de Patrimoniu",
+          "end": "23:55",
+          "title": "Sommersby, Dramă.SUA ,1998",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "23:35",
-          "end": "01:16",
-          "title": "Din Gramofon. Muzica Chișinăului Interbelic",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "23:55",
+          "end": "01:10",
+          "title": "Alexandru Plămădeală: Voievodul artei.",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ]
     },
@@ -570,364 +590,454 @@
       "stale": false,
       "slots": [
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "01:35",
-          "end": "01:40",
-          "title": "Aurel Chirtoacă. Minune de Crăciun",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "00:00",
+          "end": "02:15",
+          "title": "Liliacul. Spectacol",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "01:40",
-          "end": "01:45",
-          "title": "Reflecții de iarnă. Maria Stoianov",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "01:20",
+          "end": "02:35",
+          "title": "Vasile Zubcu -Codreanu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "01:45",
-          "end": "03:30",
-          "title": "O seară în familie de Crăciun",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "02:15",
+          "end": "03:00",
+          "title": "Colinde, colinde…",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "03:30",
-          "end": "04:40",
-          "title": "F.A. Dănilă Prepeleac",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "02:35",
+          "end": "03:25",
+          "title": "Vedete la bis",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "04:40",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "03:00",
+          "end": "04:00",
+          "title": "Portrete de creație. Mihai Potârniche",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "03:25",
+          "end": "03:50",
+          "title": "Nova Ars",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "03:50",
+          "end": "05:25",
+          "title": "Carols in jazz. Winter Lights",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "04:00",
+          "end": "05:15",
+          "title": "Balet. Acolo unde înfloresc Ghioceii",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "05:15",
           "end": "06:00",
-          "title": "Spectacol \"Poveste de Crăciun\"",
+          "title": "De-ale teatrului. L.Voleanschi",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "05:25",
+          "end": "05:30",
+          "title": "Această clipă. Transparenta suflare",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "05:30",
+          "end": "06:00",
+          "title": "Portrete în timp. Tudor Cataraga",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
           "start": "05:58",
           "end": "06:00",
           "title": "Deschiderea Statiei",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "06:00",
-          "end": "06:55",
-          "title": "Acasă de sărbători",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "06:55",
           "end": "07:00",
-          "title": "Reflecții de iarnă. Igor Guzun",
+          "title": "Cine vine la noi",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "07:00",
           "end": "07:30",
-          "title": "Tezaur. Colindatul cetelor de bărbați",
+          "title": "Tezaur. Meșterii sărbătorilor",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "07:30",
           "end": "08:00",
           "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "08:00",
           "end": "08:30",
-          "title": "Dor. Chișinău",
+          "title": "Proiect. Ștefan Eșanu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "08:30",
-          "end": "09:30",
-          "title": "Portrete de creație. Mihai Potârniche",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "08:00",
+          "end": "09:00",
+          "title": "Dor. Sanie cu zurgălăi",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "09:30",
-          "end": "11:50",
-          "title": "Colinde , colinde…",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "09:00",
+          "end": "10:00",
+          "title": "F.D. Croația mea ..",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "11:50",
-          "end": "11:55",
-          "title": "Reflecții de iarnă",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "10:00",
+          "end": "11:15",
+          "title": "Ce dragoste veche- Actorii",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "11:55",
-          "end": "12:00",
-          "title": "Publicitate",
-          "filler": true,
+          "day": 7,
+          "dayName": "duminică",
+          "start": "11:15",
+          "end": "12:10",
+          "title": "Vedete la bis",
+          "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "12:00",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "12:10",
+          "end": "12:40",
+          "title": "F.D. Un Rol cu Elena Chioibaș",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "12:40",
           "end": "12:50",
-          "title": "De-ale teatrului. L.Voleanschi",
+          "title": "Acasă de sărbători. Megapolis",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "12:50",
           "end": "12:55",
-          "title": "Necuvintele",
+          "title": "Această clipă. Transparenta suflare",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "12:55",
           "end": "13:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "13:00",
-          "end": "14:25",
-          "title": "Balet. Acolo unde înfloresc Ghioceii",
+          "end": "13:55",
+          "title": "Concert \"Doina 95 -Vocea generațiilor\"",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "14:25",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "13:55",
+          "end": "14:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "14:00",
+          "end": "14:26",
+          "title": "DW Arts",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "14:26",
           "end": "14:30",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "14:30",
           "end": "14:56",
           "title": "DW Euromaxx",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "14:56",
           "end": "15:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "15:00",
+          "end": "15:25",
+          "title": "F.D. Un Rol cu Andrei Moșoi",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "15:25",
           "end": "15:30",
-          "title": "# Cultura",
-          "filler": false,
+          "title": "Publicitate",
+          "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "15:30",
+          "end": "15:56",
+          "title": "Nova Ars",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2026-12-27"
+        },
+        {
+          "day": 7,
+          "dayName": "duminică",
+          "start": "15:56",
           "end": "16:00",
-          "title": "Primiți Colinda ?",
-          "filler": false,
+          "title": "Publicitate",
+          "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "16:00",
-          "end": "17:00",
-          "title": "F.D. Croația mea ..",
+          "end": "17:20",
+          "title": "F.D. Șapte personaje în cautarea unui teatru",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "17:00",
-          "end": "18:00",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "17:20",
+          "end": "18:15",
           "title": "Cine vine la noi",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:00",
-          "end": "18:30",
-          "title": "Tezaur. Meșterii sărbătorilor",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2026-12-26"
-        },
-        {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "18:30",
-          "end": "19:00",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "18:15",
+          "end": "18:45",
           "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "19:00",
-          "end": "19:45",
-          "title": "Colinde, colinde...",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "18:45",
+          "end": "19:15",
+          "title": "Portrete în timp. Tudor Cataraga",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "19:45",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "19:15",
           "end": "20:00",
-          "title": "Chișinăul de ieri și de azi. Str. Bulgară",
+          "title": "Vedete la bis",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "20:00",
-          "end": "20:30",
-          "title": "Proiect. Ștefan Eșanu",
+          "end": "20:35",
+          "title": "SoArta. Ala Menșicov",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "20:30",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "20:35",
           "end": "21:00",
-          "title": "Dor. Sanie cu zurgălăi",
+          "title": "Culoarea umbrei",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:00",
           "end": "21:54",
-          "title": "F.D. Magica lume a mirodeniilor, ep. 1",
+          "title": "F.D. Magica lume a mirodeniilor, ep. 2",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "21:54",
           "end": "22:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
+          "day": 7,
+          "dayName": "duminică",
           "start": "22:00",
-          "end": "23:55",
-          "title": "Concert de Crăciun",
+          "end": "23:35",
+          "title": "Carols in jazz. Winter Lights",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         },
         {
-          "day": 6,
-          "dayName": "sâmbătă",
-          "start": "23:55",
-          "end": "00:00",
-          "title": "Reflecții de iarnă",
+          "day": 7,
+          "dayName": "duminică",
+          "start": "23:35",
+          "end": "01:20",
+          "title": "Spărgătorul de nuci. Spectacol",
           "filler": false,
           "dayAssumed": true,
-          "date": "2026-12-26"
+          "date": "2026-12-27"
         }
       ]
     },
