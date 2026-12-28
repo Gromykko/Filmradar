@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T01:40:26.783Z",
-  "updatedAtLocal": "28 dec. 2026, 03:40",
+  "updatedAt": "2026-12-28T09:42:07.547Z",
+  "updatedAtLocal": "28 dec. 2026, 11:41",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2058,6 +2058,51 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Unde te poți adresa dacă nu reușești să-ți găsești un loc de muncă în Moldova",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Ce planuri ai pentru săptămâna viitoare? Am pregătit o listă de evenimente la care poți să mergi împreună cu prietenii",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Revelion fără ninsori și temperaturi de până la +10 °C. Cum va fi vremea în perioada 28 decembrie – 3 ianuarie",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "(studiu) Ce atitudine au tinerii din Moldova față de NATO, Rusia și UE. Opiniile diferă mult în funcție de limba vorbită acasă",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Cinci cercetători de la USM și UTM au fost incluși în topul celor mai influenți oameni de știință din 2026, potivit Elsevier",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cine sunt cei 22 de tineri premiați la Gala Studenților Originari din Republica Moldova 2026",
           "filler": false,
           "news": true
@@ -2077,51 +2122,6 @@
           "start": null,
           "end": null,
           "title": "(studiu) Cât de des tinerii din Moldova merg la biserică, chiar dacă se declară creștini ortodocși",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cine are cele mai mari șanse să reprezinte Moldova la Eurovision 2027? Ce arată sondajele Eurovisionworld",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Un colier din aur și un prosop de 16.670 de lei. Ce cadouri a primit Maia Sandu în 2026 și pe care dintre ele l-a răscumpărat",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Aproape jumătate dintre tinerii din Moldova se gândesc să plece din țară în următorii trei ani",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Studenții moldoveni pot învăța gratuit în China datorită burselor de licență, masterat și doctorat. Ce acte trebuie să conțină dosarul",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "O tânără din Moldova a lansat o platformă care te ajută să înveți matematica, chimia și biologia",
           "filler": false,
           "news": true
         },
@@ -2234,6 +2234,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Copiii din Republica Moldova și Ucraina au sărbătorit Crăciunul împreună, prin colinde și tradiții",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "DOC // Registrul monumentelor ocrotite de stat va fi actualizat și completat cu șapte obiective noi. Documentul, publicat în Monitorul Oficial",
           "filler": false,
           "news": true
@@ -2262,15 +2271,6 @@
           "start": null,
           "end": null,
           "title": "Instituțiile media pot propune domeniile care vor beneficia de subvenții în 2027. Ministerul Culturii a lansat consultările publice",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Cronica ARHIVELOR // Igor Vieru – pictorul care a dat viață satului basarabean",
           "filler": false,
           "news": true
         },
@@ -2325,6 +2325,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Cronica ARHIVELOR // Igor Vieru – pictorul care a dat viață satului basarabean",
           "filler": false,
           "news": true
         },
@@ -2405,7 +2414,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Cronica ARHIVELOR // Grigore Grigoriu, actorul care a cucerit publicul prin talent și autenticitate",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2414,7 +2423,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Cronica ARHIVELOR // Grigore Grigoriu, actorul care a cucerit publicul prin talent și autenticitate",
           "filler": false,
           "news": true
         },
@@ -2586,15 +2595,6 @@
           "start": null,
           "end": null,
           "title": "Muzica folk românească a pierdut una dintre vocile sale emblematice: Ducu Bertzi a murit la 71 de ani",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "CRONICA ARHIVELOR // Anatol Eremia, lingvistul care a descifrat istoria ascunsă în numele localităților din Republica Moldova",
           "filler": false,
           "news": true
         },
