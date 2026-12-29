@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T12:22:34.142Z",
-  "updatedAtLocal": "29 dec. 2026, 14:22",
+  "updatedAt": "2026-12-29T20:27:11.805Z",
+  "updatedAtLocal": "29 dec. 2026, 22:26",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2265,6 +2265,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Cronica ARHIVELOR // Vlad Ioviță, personalitate marcantă a cinematografiei și literaturii naționale",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "FOTO // Casa de Cultură din Dubăsarii Vechi, renovată cu patru milioane de lei. „Lăutarii” au marcat redeschiderea printr-un concert",
           "filler": false,
           "news": true
@@ -2293,15 +2302,6 @@
           "start": null,
           "end": null,
           "title": "DOC // Registrul monumentelor ocrotite de stat va fi actualizat și completat cu șapte obiective noi. Documentul, publicat în Monitorul Oficial",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "GALERIE FOTO // Crăciunul în Republica Moldova: colinde, datini și spiritul sărbătorii",
           "filler": false,
           "news": true
         },
@@ -2356,6 +2356,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "GALERIE FOTO // Crăciunul în Republica Moldova: colinde, datini și spiritul sărbătorii",
           "filler": false,
           "news": true
         },
@@ -2436,7 +2445,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Măsuri sporite de siguranță la concerte și spectacole în perioada sărbătorilor de iarnă",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2445,7 +2454,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "Măsuri sporite de siguranță la concerte și spectacole în perioada sărbătorilor de iarnă",
           "filler": false,
           "news": true
         },
@@ -2617,15 +2626,6 @@
           "start": null,
           "end": null,
           "title": "Secvențe din culisele cinematografiei, într-o expoziție dedicată regizorului Ion Chistruga",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Eurovision 2027, selecția națională: 43 de piese au fost înscrise în concurs",
           "filler": false,
           "news": true
         },
