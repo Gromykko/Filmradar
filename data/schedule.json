@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T08:38:15.287Z",
-  "updatedAtLocal": "30 dec. 2026, 10:37",
+  "updatedAt": "2026-12-30T16:57:16.503Z",
+  "updatedAtLocal": "30 dec. 2026, 18:56",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -2078,7 +2078,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Angajații din Republica Moldova vor avea mai multe zile de concediu anual. Modificările vor intra în vigoare în 2028",
+          "title": "Indemnizația pentru copiii aflați în plasament familial crește de peste două ori, dar rămâne sub minimul de existență",
           "filler": false,
           "news": true
         },
@@ -2087,7 +2087,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Un antrenor din cadrul unei școli sportive a fost condamnat la închisoare pentru hărțuirea sexuală a unei eleve",
+          "title": "Lista celor 16 orașe din Republica Moldova care au renunțat la focurile de artificii de revelion. Cine s-a opus inițiativei",
           "filler": false,
           "news": true
         },
@@ -2096,7 +2096,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Susții bacalaureatul în acest an școlar și înveți la Chișinău? Cum te poți înscrie la lecții gratuite de pregătire pentru examene",
+          "title": "Burse de 2,6 ori mai mari pentru doctoranzi din banii destinați studiilor de licență și master. Ce proiect a votat Guvernul",
           "filler": false,
           "news": true
         },
@@ -2105,7 +2105,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Lista artiștilor care vor evolua la concertul de Anul Nou din Piața Marii Adunări Naționale",
+          "title": "Ministerul Mediului îndeamnă toate primăriile din țară să renunțe la artificii. Ce orașe au făcut-o în anii precedenți",
           "filler": false,
           "news": true
         },
@@ -2114,7 +2114,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Petrece două săptămâni la sediul ONU din Geneva. Studenții care fac un program de masterat sau doctorat pot aplica",
+          "title": "Rabota.md – site-ul nr. 1 de căutare de lucru în Moldova conform rezultatelor anului 2026",
           "filler": false,
           "news": true
         },
@@ -2123,7 +2123,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Ești elev(ă) la liceu? Te poți înscrie în selecția echipei naționale pentru Campionatul Mondial de Dezbateri",
+          "title": "Ce program de lucru vor avea băncile, poșta și ASP de revelion și Crăciun pe stil vechi",
           "filler": false,
           "news": true
         },
@@ -2132,7 +2132,16 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Ce înseamnă, în mod practic, „starea de bine” a copiilor la școală?",
+          "title": "„Și-a fost noapte…” la clubul de carte #diez și Librăriile Cartier. Când vom discuta despre romanul lui Aureliu Busuioc",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "Ce s-a întâmplat în sistemul educațional din Moldova în 2026",
           "filler": false,
           "news": true
         },
@@ -2245,6 +2254,15 @@
           "dayName": null,
           "start": null,
           "end": null,
+          "title": "Filmele moldovenești, susținute cu 30 de milioane de lei. Banii vor merge în producție și distribuție",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
           "title": "Cronica ARHIVELOR // Vlad Ioviță, personalitate marcantă a cinematografiei și literaturii naționale",
           "filler": false,
           "news": true
@@ -2273,15 +2291,6 @@
           "start": null,
           "end": null,
           "title": "Copiii din Republica Moldova și Ucraina au sărbătorit Crăciunul împreună, prin colinde și tradiții",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "DOC // Registrul monumentelor ocrotite de stat va fi actualizat și completat cu șapte obiective noi. Documentul, publicat în Monitorul Oficial",
           "filler": false,
           "news": true
         },
@@ -2336,6 +2345,15 @@
           "start": null,
           "end": null,
           "title": "Primiți cele mai recente știri direct pe E-mailul dvs.",
+          "filler": false,
+          "news": true
+        },
+        {
+          "day": null,
+          "dayName": null,
+          "start": null,
+          "end": null,
+          "title": "DOC // Registrul monumentelor ocrotite de stat va fi actualizat și completat cu șapte obiective noi. Documentul, publicat în Monitorul Oficial",
           "filler": false,
           "news": true
         },
@@ -2416,7 +2434,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "„Hai acasă de Crăciun”: Concerte și spectacole vor fi organizate în localitățile din țară",
+          "title": "Banca Națională a Moldovei",
           "filler": false,
           "news": true
         },
@@ -2425,7 +2443,7 @@
           "dayName": null,
           "start": null,
           "end": null,
-          "title": "Banca Națională a Moldovei",
+          "title": "„Hai acasă de Crăciun”: Concerte și spectacole vor fi organizate în localitățile din țară",
           "filler": false,
           "news": true
         },
@@ -2597,15 +2615,6 @@
           "start": null,
           "end": null,
           "title": "Cronica ARHIVELOR // O înregistrare rară cu Iurie Sadovnic și Anastasia Lazariuc, readusă în atenția publicului",
-          "filler": false,
-          "news": true
-        },
-        {
-          "day": null,
-          "dayName": null,
-          "start": null,
-          "end": null,
-          "title": "Secvențe din culisele cinematografiei, într-o expoziție dedicată regizorului Ion Chistruga",
           "filler": false,
           "news": true
         },
