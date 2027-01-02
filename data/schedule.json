@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T18:07:41.709Z",
-  "updatedAtLocal": "1 ian. 2027, 20:07",
+  "updatedAt": "2027-01-02T00:06:40.995Z",
+  "updatedAtLocal": "2 ian. 2027, 02:06",
   "timezone": "Europe/Chisinau",
   "channels": [
     {
@@ -16,734 +16,484 @@
       "stale": false,
       "slots": [
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "00:00",
-          "end": "00:02",
-          "title": "Imnul RM",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "00:35",
+          "end": "01:20",
+          "title": "La noi în sat",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "00:02",
-          "end": "01:35",
-          "title": "Revelion 2027. Melodii care nu apun",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "01:00",
-          "end": "01:23",
-          "title": "Busola memoriei",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "01:23",
-          "end": "03:30",
-          "title": "Gala de Revelion. Concert de la TNOB",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "01:35",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "01:20",
           "end": "02:20",
-          "title": "File de poveste",
+          "title": "Sărbători la papion. Orchestra \"Plai Moldovenesc\"",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "02:20",
-          "end": "02:55",
-          "title": "Melodii de sărbătoare",
+          "end": "03:50",
+          "title": "Pe la case Vă urăm… Orchestra Mugurel",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "02:55",
-          "end": "04:25",
-          "title": "Linda Lee Hopkins: sacralitatea gospel.Documentar, Arte Franța, 2017",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "03:12",
+          "end": "03:52",
+          "title": "Revelion cu pici- 2025.",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "03:30",
-          "end": "04:10",
-          "title": "O invitație la nostalgie (Plai Moldovenesc)",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:10",
-          "end": "05:15",
-          "title": "Vis de iarnă. Orchestra Frațiilor Advahov",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:25",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "03:52",
           "end": "05:15",
           "title": "LIVE STUDIO Muzical",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "05:15",
           "end": "05:58",
           "title": "Mesager. Program informativ + știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "05:15",
-          "end": "05:58",
-          "title": "Mesager. Program informativ + știri sportive",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "05:58",
           "end": "06:00",
           "title": "Deschiderea stației",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "05:58",
-          "end": "06:00",
-          "title": "Deschiderea stației",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "06:00",
-          "end": "07:45",
-          "title": "Spărgătorul de nuci. Spectacol de balet. 2018",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "06:00",
           "end": "06:55",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "06:55",
           "end": "07:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "07:00",
           "end": "07:30",
           "title": "Live studio. Program de divertisment",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "07:30",
           "end": "07:40",
           "title": "Să luăm aminte",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "07:40",
           "end": "08:25",
           "title": "Cuvintele credinței",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "07:45",
-          "end": "07:50",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "07:50",
-          "end": "08:42",
-          "title": "Ca de sărbători cu orchestra Plai Moldovenesc. Concert",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "08:25",
           "end": "08:30",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "08:30",
-          "end": "08:55",
-          "title": "Reporter pentru sănătate",
+          "end": "09:00",
+          "title": "Moldova de patrimoniu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:42",
-          "end": "08:46",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:46",
-          "end": "09:00",
-          "title": "Revelion Acasă în Europa. Snails",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:55",
-          "end": "09:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "09:00",
           "end": "10:00",
-          "title": "Zuper show. O poveste de iarnă",
+          "title": "Zuper show. O poveste de iarna",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "09:00",
-          "end": "11:10",
-          "title": "Boom Show. Program muzical",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "10:00",
           "end": "10:05",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "10:05",
-          "end": "12:15",
-          "title": "Boom Show. Program muzical",
+          "end": "10:56",
+          "title": "Neînfricatul rege al nopții. Documentar. Slovenia, 2024",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "11:10",
-          "end": "11:15",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "10:56",
+          "end": "11:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "11:15",
-          "end": "12:10",
-          "title": "Patrick și balena. Documentar. Germania, 2024",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "11:00",
+          "end": "12:00",
+          "title": "O seară în familie",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "12:10",
-          "end": "12:15",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "12:00",
+          "end": "12:05",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "12:15",
-          "end": "13:30",
-          "title": "Les Forains. Balet urban. Franța, 2018",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "12:05",
+          "end": "12:25",
+          "title": "Revelion Acasă în Europa. Zdob și Zdub",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "13:30",
-          "end": "13:35",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "12:25",
+          "end": "13:55",
+          "title": "Anul Nou, ritm și show. Program de divertisment pentru copii",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "13:55",
+          "end": "14:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "13:35",
-          "end": "15:15",
-          "title": "Fantasticul domn FOX. Film de animație. UK, 2009",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "14:00",
+          "end": "14:40",
+          "title": "Pământ și oameni",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "14:40",
+          "end": "14:45",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "14:45",
-          "end": "14:50",
+          "end": "15:10",
+          "title": "Tezaur",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "15:10",
+          "end": "15:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "14:50",
-          "end": "15:25",
-          "title": "Melodii de sărbătoare",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "15:15",
-          "end": "15:20",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:20",
-          "end": "15:55",
-          "title": "ЩоTижневик. Săptămânal (ucr.) Best Off",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:25",
-          "end": "15:30",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:30",
-          "end": "16:00",
-          "title": "Cântec, dor și omenie",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:55",
-          "end": "16:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "16:00",
-          "end": "17:10",
-          "title": "File de poveste",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "16:00",
-          "end": "16:30",
-          "title": "# Cultura",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "16:30",
           "end": "16:55",
-          "title": "Focus Europa. Coproducție TRM-DW",
+          "title": "Tribute. Aplauze la scena deschisă. Program de divertisment.",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "16:55",
           "end": "17:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "17:00",
+          "end": "17:25",
+          "title": "Departe / Aproape",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "17:25",
+          "end": "17:30",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "17:30",
+          "end": "17:55",
+          "title": "Focus Europa. Coproducție TRM-DW",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "17:55",
           "end": "18:00",
-          "title": "Stil nou",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "17:10",
-          "end": "17:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "17:15",
-          "end": "17:45",
-          "title": "Всегда на высоте",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "17:45",
-          "end": "17:50",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "17:50",
-          "end": "20:55",
-          "title": "Telerevelion. Călătorie în noaptea dintre ani",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "18:00",
-          "end": "18:45",
-          "title": "La noi în sat",
+          "end": "18:28",
+          "title": "Dimensiunea diplomatică",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "18:45",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "18:28",
+          "end": "18:30",
+          "title": "PUBLICITATE",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "18:30",
+          "end": "18:55",
+          "title": "#Cultura",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "18:55",
           "end": "19:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "19:00",
           "end": "19:10",
           "title": "Știri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "19:10",
           "end": "19:15",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "19:15",
-          "end": "20:15",
-          "title": "O seară în familie",
+          "end": "20:05",
+          "title": "Vibe nou în Anul Nou. Plai Moldovenesc",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "20:15",
-          "end": "20:20",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "20:20",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "20:05",
           "end": "20:55",
-          "title": "În ritm de dans",
+          "title": "Arbitrii eleganței",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "20:55",
           "end": "21:00",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "20:55",
-          "end": "21:00",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "21:00",
           "end": "21:30",
           "title": "Mesager. Program informativ",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "21:00",
-          "end": "21:30",
-          "title": "Mesager. Program informativ",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "21:30",
           "end": "21:45",
           "title": "Știri sportive",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "21:30",
-          "end": "21:45",
-          "title": "Știri sportive",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "21:45",
           "end": "21:50",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "21:45",
-          "end": "21:50",
-          "title": "PUBLICITATE",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "21:50",
-          "end": "23:33",
-          "title": "Revelion 2027. Melodii ce nu apun",
+          "end": "23:27",
+          "title": "Căsătorie în stil italian. Comedie. Italia, 1964",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "21:50",
-          "end": "23:40",
-          "title": "Mic dejun la Tiffany. Comedie. SUA, 1961",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "23:33",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "23:27",
           "end": "23:35",
           "title": "PUBLICITATE",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "23:35",
-          "end": "01:00",
-          "title": "Seară de vis ...",
+          "end": "00:10",
+          "title": "File de poveste",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "23:40",
-          "end": "00:35",
-          "title": "Seară de vis ...",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         }
       ]
     },
@@ -760,374 +510,444 @@
       "stale": false,
       "slots": [
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "00:00",
-          "end": "03:00",
-          "title": "Revelion de colecție P.2",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "01:15",
+          "end": "01:45",
+          "title": "Portrete în timp. Vasile Tăbîrță",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "03:00",
-          "end": "04:05",
-          "title": "F.A. Povestea prostiei omenești",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "01:45",
+          "end": "02:15",
+          "title": "Pe la case vă urăm. Orchestra \"Mugurel\"",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:05",
-          "end": "04:35",
-          "title": "Identitate Basarabia. Stela Verebceanu",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "02:15",
+          "end": "02:30",
+          "title": "Lecturi A la carte",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:35",
-          "end": "04:45",
-          "title": "F.D. Capra",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:45",
-          "end": "04:50",
-          "title": "Reflecții de iarnă",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "04:50",
-          "end": "06:00",
-          "title": "Spectacol \"Amintiri din copilărie \"",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "05:58",
-          "end": "06:00",
-          "title": "Deschiderea Statiei",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "06:00",
-          "end": "07:00",
-          "title": "Cine vine la noi",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "07:00",
-          "end": "07:30",
-          "title": "Tezaur. Pe aripile copilăriei la teatrul B.P.Hajdeu, Cahul",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "07:30",
-          "end": "08:00",
-          "title": "Moldova de patrimoniu",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:00",
-          "end": "08:30",
-          "title": "Dor. Olga Ciolacu",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:30",
-          "end": "08:55",
-          "title": "Acasă de sărbători",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "08:55",
-          "end": "09:00",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "02:30",
+          "end": "02:35",
           "title": "Necuvintele",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "09:00",
-          "end": "09:10",
-          "title": "F.D. Ecoul sărbătorilor de iarnă",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "02:35",
+          "end": "03:50",
+          "title": "Spectacol \" Păsările tinereței noastre\" P.1",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "09:10",
-          "end": "09:40",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "03:50",
+          "end": "05:30",
+          "title": "Secunda care sunt eu. Maria Mocanu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "05:30",
+          "end": "06:00",
           "title": "SoArta. Maria Mardare - Fusu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "09:40",
-          "end": "09:55",
-          "title": "Am venit să vă urăm",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "05:58",
+          "end": "06:00",
+          "title": "Deschiderea Stației",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "09:55",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "06:00",
+          "end": "06:50",
+          "title": "Cine vine la noi",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "06:50",
+          "end": "07:20",
+          "title": "Tezaur. Meșterii sărbătorilor",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "07:20",
+          "end": "07:50",
+          "title": "Moldova de patrimoniu",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "07:50",
+          "end": "08:00",
+          "title": "Crochiu de iarnă",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "08:00",
+          "end": "08:30",
+          "title": "Artelier. Vitalie și Antonina Grișciuc",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "08:30",
+          "end": "09:00",
+          "title": "Dor. Ion Aldea - Teodorovici",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "09:00",
           "end": "10:00",
-          "title": "Publicitate",
-          "filler": true,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "10:00",
-          "end": "10:27",
-          "title": "Portrete în timp. Vasile Pascaru",
+          "title": "F.D. Gurie Mitropolitul",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "10:27",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "10:00",
+          "end": "10:25",
+          "title": "Singur în fața dragostei. Glebus Sainciuc",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "10:25",
           "end": "10:30",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "11:00",
-          "end": "12:25",
-          "title": "Spectacol \" Păsările tinereței noastre\" P.1",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "10:30",
+          "end": "10:55",
+          "title": "SoArta. Paulina Zavtoni",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "10:55",
+          "end": "11:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "11:00",
+          "end": "12:25",
+          "title": "Spectacol \" Păsările tinereței noastre\" P.2",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "12:25",
           "end": "12:30",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "12:30",
-          "end": "14:30",
-          "title": "\"Povești fară cuvinte\". Suite din balet",
+          "end": "12:57",
+          "title": "Identitate Basarabia. Alexandru Samoilă",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "14:30",
-          "end": "15:00",
-          "title": "Portrete în timp. Vasile Tăbîrță",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:00",
-          "end": "15:35",
-          "title": "Pe la case vă urăm. Orchestra \"Mugurel\"",
-          "filler": false,
-          "dayAssumed": true,
-          "date": "2027-01-01"
-        },
-        {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:35",
-          "end": "15:40",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "12:57",
+          "end": "13:00",
           "title": "Publicitate",
           "filler": true,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "15:40",
-          "end": "16:00",
-          "title": "Proiect. Bienala de artă de la Veneția",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "13:00",
+          "end": "14:25",
+          "title": "Concert simfonic. Valsuri și Dansuri",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "16:00",
-          "end": "17:10",
-          "title": "F.D. Gurie Mitropolitul",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "14:25",
+          "end": "14:30",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "14:30",
+          "end": "14:56",
+          "title": "DW Arts",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "17:10",
-          "end": "18:00",
-          "title": "Cine vine la noi",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "14:56",
+          "end": "15:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "15:00",
+          "end": "15:26",
+          "title": "DW Euromaxx",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "18:00",
-          "end": "18:30",
-          "title": "Tezaur. Meșterii sărbătorilor",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "15:26",
+          "end": "15:30",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "15:30",
+          "end": "16:20",
+          "title": "Confesiuni. Victor Ciutac",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "18:30",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "16:20",
+          "end": "16:40",
+          "title": "F.D. Ce te legeni, codrule...",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "16:40",
+          "end": "16:55",
+          "title": "Cinemateca universală. Akira Kurosawa",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "16:55",
+          "end": "17:00",
+          "title": "Publicitate",
+          "filler": true,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "17:00",
+          "end": "18:55",
+          "title": "Evantai Folcloric. Maria Sarabaș",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "18:55",
           "end": "19:00",
-          "title": "Moldova de patrimoniu",
+          "title": "Necuvintele",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "19:00",
           "end": "19:30",
-          "title": "Buna seara cu Maria Mocanu",
+          "title": "Artelier. Gh. Postovanu",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "19:30",
           "end": "20:00",
-          "title": "Revelion. Acasă în Europa. Lăutarii",
+          "title": "Dor. Step",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "20:00",
-          "end": "20:30",
-          "title": "Artelier. Vitalie și Antonina Grișciuc",
+          "end": "20:46",
+          "title": "Confesiuni. Victor Ciutac",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "20:30",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "20:46",
           "end": "21:00",
-          "title": "SoArta. Maria Mardare - Fusu",
+          "title": "Crochiu de iarnă",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "21:00",
+          "end": "22:45",
+          "title": "Spărgătorul de nuci. Spectacol",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "22:45",
           "end": "22:50",
-          "title": "Secunda care sunt eu. Maria Mocanu",
+          "title": "Reflecții de iarnă",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
+          "day": 6,
+          "dayName": "sâmbătă",
           "start": "22:50",
-          "end": "23:00",
-          "title": "F.D. Ecoul sărbătorilor de iarnă",
+          "end": "23:10",
+          "title": "Revelion. Acasă în Europa. Zdob și Zdub",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
         },
         {
-          "day": 5,
-          "dayName": "vineri",
-          "start": "23:00",
-          "end": "01:15",
-          "title": "Liliacul. Spectacol. Franța",
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "23:10",
+          "end": "23:35",
+          "title": "SoArta. Paulina Zavtoni",
           "filler": false,
           "dayAssumed": true,
-          "date": "2027-01-01"
+          "date": "2027-01-02"
+        },
+        {
+          "day": 6,
+          "dayName": "sâmbătă",
+          "start": "23:35",
+          "end": "00:50",
+          "title": "Concert simfonic. Valsuri și Dansuri",
+          "filler": false,
+          "dayAssumed": true,
+          "date": "2027-01-02"
         }
       ]
     },
